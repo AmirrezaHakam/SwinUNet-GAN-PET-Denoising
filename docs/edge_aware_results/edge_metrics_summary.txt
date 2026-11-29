@@ -1,0 +1,37 @@
+======================================================================
+EDGE-AWARE EVALUATION — POST-HOC RESULTS
+======================================================================
+
+Edge-Weighted MAE lambda : 2.0
+  formula : EW-MAE = mean( |pred - target| * (1 + 2.0 * G_norm) )
+  G_norm  : Sobel(target) / max(Sobel(target))
+
+Gradient-Magnitude MAE
+  formula : GM-MAE = mean( |Sobel(pred) - Sobel(target)| )
+
+Metric                         Phase2                     Phase3
+----------------------------------------------------------------------
+                  mean          std          mean          std  
+----------------------------------------------------------------------
+PSNR           22.7798       2.7973       33.5359       4.5396  
+SSIM            0.8571       0.0286        0.9442       0.0255  
+RMSE            0.0744       0.0094        0.0225       0.0077  
+MAE             0.0433       0.0061        0.0143       0.0056  
+EW_MAE          0.0634       0.0108        0.0204       0.0088  
+GM_MAE          0.0624       0.0109        0.0333       0.0104  
+----------------------------------------------------------------------
+  Phase2: N = 126 slices
+  Phase3: N = 126 slices
+
+Metric definitions:
+  PSNR   : Peak Signal-to-Noise Ratio (dB), higher=better
+  SSIM   : Structural Similarity Index [0,1], higher=better
+  RMSE   : Root Mean Square Error, lower=better
+  MAE    : Mean Absolute Error, lower=better
+  EW-MAE : Edge-Weighted MAE (edge pixels penalised more), lower=better
+  GM-MAE : Gradient-Magnitude MAE (edge sharpness fidelity), lower=better
+
+Checkpoints used:
+  Phase 2 : D:\Books\Master\Thesis\Codes\Phase2_DeepLearning\experiments\exp001_baseline_swin_unet\checkpoints\best.pth
+  Phase 3 : D:\Books\Master\Thesis\Codes\Phase3_DeepLearning\experiments\exp002_gan_refinement\checkpoints\best_gan.pth
+======================================================================

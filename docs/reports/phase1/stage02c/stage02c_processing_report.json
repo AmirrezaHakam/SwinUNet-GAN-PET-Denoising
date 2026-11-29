@@ -1,0 +1,1553 @@
+{
+  "stage": "Stage 02c - Spatial Normalization",
+  "timestamp": "2025-12-08T15:54:15.846325",
+  "parameters": {
+    "template": "MNI152",
+    "resolution": "2mm",
+    "transform": "Affine",
+    "library": "ANTsPy"
+  },
+  "statistics": {
+    "total": 256,
+    "successful": 256,
+    "failed": 0
+  },
+  "results": [
+    {
+      "subject_id": "002_S_0413",
+      "status": "success",
+      "time": 1.7399866580963135,
+      "output_path": "002_S_0413_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_0685",
+      "status": "success",
+      "time": 1.9776723384857178,
+      "output_path": "002_S_0685_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_0729",
+      "status": "success",
+      "time": 1.8287243843078613,
+      "output_path": "002_S_0729_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_1155",
+      "status": "success",
+      "time": 1.0312750339508057,
+      "output_path": "002_S_1155_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_1261",
+      "status": "success",
+      "time": 0.9201507568359375,
+      "output_path": "002_S_1261_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_1268",
+      "status": "success",
+      "time": 1.3359854221343994,
+      "output_path": "002_S_1268_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_1280",
+      "status": "success",
+      "time": 1.0909931659698486,
+      "output_path": "002_S_1280_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_2010",
+      "status": "success",
+      "time": 1.9140918254852295,
+      "output_path": "002_S_2010_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_2043",
+      "status": "success",
+      "time": 2.335017681121826,
+      "output_path": "002_S_2043_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_2073",
+      "status": "success",
+      "time": 1.9413344860076904,
+      "output_path": "002_S_2073_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_4171",
+      "status": "success",
+      "time": 2.497844696044922,
+      "output_path": "002_S_4171_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_4213",
+      "status": "success",
+      "time": 1.2005634307861328,
+      "output_path": "002_S_4213_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_4225",
+      "status": "success",
+      "time": 1.0204253196716309,
+      "output_path": "002_S_4225_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_4229",
+      "status": "success",
+      "time": 1.291435956954956,
+      "output_path": "002_S_4229_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_4237",
+      "status": "success",
+      "time": 1.323620080947876,
+      "output_path": "002_S_4237_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_4262",
+      "status": "success",
+      "time": 1.0559086799621582,
+      "output_path": "002_S_4262_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_4270",
+      "status": "success",
+      "time": 1.8028769493103027,
+      "output_path": "002_S_4270_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_4447",
+      "status": "success",
+      "time": 0.7917616367340088,
+      "output_path": "002_S_4447_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_4473",
+      "status": "success",
+      "time": 1.8894219398498535,
+      "output_path": "002_S_4473_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_4521",
+      "status": "success",
+      "time": 1.6630597114562988,
+      "output_path": "002_S_4521_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_4654",
+      "status": "success",
+      "time": 1.012725591659546,
+      "output_path": "002_S_4654_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_4746",
+      "status": "success",
+      "time": 1.1160054206848145,
+      "output_path": "002_S_4746_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_4799",
+      "status": "success",
+      "time": 0.9679803848266602,
+      "output_path": "002_S_4799_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_5178",
+      "status": "success",
+      "time": 0.9927713871002197,
+      "output_path": "002_S_5178_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_5230",
+      "status": "success",
+      "time": 1.1704075336456299,
+      "output_path": "002_S_5230_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_6007",
+      "status": "success",
+      "time": 1.10904860496521,
+      "output_path": "002_S_6007_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_6009",
+      "status": "success",
+      "time": 0.8980233669281006,
+      "output_path": "002_S_6009_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_6030",
+      "status": "success",
+      "time": 0.8703439235687256,
+      "output_path": "002_S_6030_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_6053",
+      "status": "success",
+      "time": 1.3483734130859375,
+      "output_path": "002_S_6053_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_6103",
+      "status": "success",
+      "time": 1.2386574745178223,
+      "output_path": "002_S_6103_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_6404",
+      "status": "success",
+      "time": 1.1895430088043213,
+      "output_path": "002_S_6404_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_6456",
+      "status": "success",
+      "time": 0.9598937034606934,
+      "output_path": "002_S_6456_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_6652",
+      "status": "success",
+      "time": 1.053443193435669,
+      "output_path": "002_S_6652_mni.nii.gz"
+    },
+    {
+      "subject_id": "002_S_6695",
+      "status": "success",
+      "time": 0.7600395679473877,
+      "output_path": "002_S_6695_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_0907",
+      "status": "success",
+      "time": 1.6479241847991943,
+      "output_path": "003_S_0907_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_0908",
+      "status": "success",
+      "time": 1.54915189743042,
+      "output_path": "003_S_0908_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_0981",
+      "status": "success",
+      "time": 1.5968832969665527,
+      "output_path": "003_S_0981_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_10042",
+      "status": "success",
+      "time": 1.1943058967590332,
+      "output_path": "003_S_10042_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_10073",
+      "status": "success",
+      "time": 1.1116807460784912,
+      "output_path": "003_S_10073_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_10082",
+      "status": "success",
+      "time": 1.325925588607788,
+      "output_path": "003_S_10082_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_10426",
+      "status": "success",
+      "time": 1.2296373844146729,
+      "output_path": "003_S_10426_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_1057",
+      "status": "success",
+      "time": 1.8297603130340576,
+      "output_path": "003_S_1057_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_10593",
+      "status": "success",
+      "time": 0.8657655715942383,
+      "output_path": "003_S_10593_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_10622",
+      "status": "success",
+      "time": 1.185427188873291,
+      "output_path": "003_S_10622_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_1074",
+      "status": "success",
+      "time": 1.687323808670044,
+      "output_path": "003_S_1074_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_1122",
+      "status": "success",
+      "time": 1.3400816917419434,
+      "output_path": "003_S_1122_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_2374",
+      "status": "success",
+      "time": 1.0835041999816895,
+      "output_path": "003_S_2374_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_4081",
+      "status": "success",
+      "time": 1.437312126159668,
+      "output_path": "003_S_4081_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_4119",
+      "status": "success",
+      "time": 1.4997868537902832,
+      "output_path": "003_S_4119_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_4136",
+      "status": "success",
+      "time": 1.597646713256836,
+      "output_path": "003_S_4136_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_4288",
+      "status": "success",
+      "time": 1.229001760482788,
+      "output_path": "003_S_4288_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_4350",
+      "status": "success",
+      "time": 0.723820686340332,
+      "output_path": "003_S_4350_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_4354",
+      "status": "success",
+      "time": 1.746138334274292,
+      "output_path": "003_S_4354_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_4441",
+      "status": "success",
+      "time": 0.9645915031433105,
+      "output_path": "003_S_4441_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_4555",
+      "status": "success",
+      "time": 2.5761818885803223,
+      "output_path": "003_S_4555_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_4644",
+      "status": "success",
+      "time": 0.930304765701294,
+      "output_path": "003_S_4644_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_4872",
+      "status": "success",
+      "time": 1.018420696258545,
+      "output_path": "003_S_4872_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_4900",
+      "status": "success",
+      "time": 1.2504491806030273,
+      "output_path": "003_S_4900_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_5130",
+      "status": "success",
+      "time": 1.1663458347320557,
+      "output_path": "003_S_5130_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_5154",
+      "status": "success",
+      "time": 1.0620908737182617,
+      "output_path": "003_S_5154_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6014",
+      "status": "success",
+      "time": 1.3303313255310059,
+      "output_path": "003_S_6014_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6067",
+      "status": "success",
+      "time": 1.395552396774292,
+      "output_path": "003_S_6067_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6158",
+      "status": "success",
+      "time": 1.1760401725769043,
+      "output_path": "003_S_6158_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6256",
+      "status": "success",
+      "time": 1.1493632793426514,
+      "output_path": "003_S_6256_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6258",
+      "status": "success",
+      "time": 1.1313319206237793,
+      "output_path": "003_S_6258_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6259",
+      "status": "success",
+      "time": 1.2107694149017334,
+      "output_path": "003_S_6259_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6260",
+      "status": "success",
+      "time": 1.1205244064331055,
+      "output_path": "003_S_6260_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6264",
+      "status": "success",
+      "time": 1.1684997081756592,
+      "output_path": "003_S_6264_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6268",
+      "status": "success",
+      "time": 0.8868272304534912,
+      "output_path": "003_S_6268_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6307",
+      "status": "success",
+      "time": 1.210026502609253,
+      "output_path": "003_S_6307_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6432",
+      "status": "success",
+      "time": 0.9266171455383301,
+      "output_path": "003_S_6432_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6479",
+      "status": "success",
+      "time": 1.2840895652770996,
+      "output_path": "003_S_6479_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6606",
+      "status": "success",
+      "time": 1.171384572982788,
+      "output_path": "003_S_6606_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6644",
+      "status": "success",
+      "time": 1.3509836196899414,
+      "output_path": "003_S_6644_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6833",
+      "status": "success",
+      "time": 1.2981770038604736,
+      "output_path": "003_S_6833_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6915",
+      "status": "success",
+      "time": 1.2720305919647217,
+      "output_path": "003_S_6915_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6924",
+      "status": "success",
+      "time": 1.4500057697296143,
+      "output_path": "003_S_6924_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6954",
+      "status": "success",
+      "time": 1.7110977172851562,
+      "output_path": "003_S_6954_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_6996",
+      "status": "success",
+      "time": 1.5277576446533203,
+      "output_path": "003_S_6996_mni.nii.gz"
+    },
+    {
+      "subject_id": "003_S_7010",
+      "status": "success",
+      "time": 1.145883321762085,
+      "output_path": "003_S_7010_mni.nii.gz"
+    },
+    {
+      "subject_id": "005_S_10205",
+      "status": "success",
+      "time": 1.3328285217285156,
+      "output_path": "005_S_10205_mni.nii.gz"
+    },
+    {
+      "subject_id": "005_S_10237",
+      "status": "success",
+      "time": 1.234473705291748,
+      "output_path": "005_S_10237_mni.nii.gz"
+    },
+    {
+      "subject_id": "005_S_10240",
+      "status": "success",
+      "time": 1.1177701950073242,
+      "output_path": "005_S_10240_mni.nii.gz"
+    },
+    {
+      "subject_id": "005_S_10288",
+      "status": "success",
+      "time": 0.8613157272338867,
+      "output_path": "005_S_10288_mni.nii.gz"
+    },
+    {
+      "subject_id": "005_S_10300",
+      "status": "success",
+      "time": 1.0027270317077637,
+      "output_path": "005_S_10300_mni.nii.gz"
+    },
+    {
+      "subject_id": "005_S_10302",
+      "status": "success",
+      "time": 1.4502248764038086,
+      "output_path": "005_S_10302_mni.nii.gz"
+    },
+    {
+      "subject_id": "005_S_10421",
+      "status": "success",
+      "time": 1.03961181640625,
+      "output_path": "005_S_10421_mni.nii.gz"
+    },
+    {
+      "subject_id": "005_S_10446",
+      "status": "success",
+      "time": 0.7146801948547363,
+      "output_path": "005_S_10446_mni.nii.gz"
+    },
+    {
+      "subject_id": "005_S_10646",
+      "status": "success",
+      "time": 1.0141661167144775,
+      "output_path": "005_S_10646_mni.nii.gz"
+    },
+    {
+      "subject_id": "005_S_10658",
+      "status": "success",
+      "time": 0.7856698036193848,
+      "output_path": "005_S_10658_mni.nii.gz"
+    },
+    {
+      "subject_id": "005_S_10805",
+      "status": "success",
+      "time": 0.7541375160217285,
+      "output_path": "005_S_10805_mni.nii.gz"
+    },
+    {
+      "subject_id": "005_S_4168",
+      "status": "success",
+      "time": 1.11979341506958,
+      "output_path": "005_S_4168_mni.nii.gz"
+    },
+    {
+      "subject_id": "005_S_6084",
+      "status": "success",
+      "time": 1.3767368793487549,
+      "output_path": "005_S_6084_mni.nii.gz"
+    },
+    {
+      "subject_id": "005_S_6427",
+      "status": "success",
+      "time": 1.385725975036621,
+      "output_path": "005_S_6427_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_0498",
+      "status": "success",
+      "time": 0.6881439685821533,
+      "output_path": "006_S_0498_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_0731",
+      "status": "success",
+      "time": 1.2162437438964844,
+      "output_path": "006_S_0731_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_10504",
+      "status": "success",
+      "time": 9.52320408821106,
+      "output_path": "006_S_10504_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_4485",
+      "status": "success",
+      "time": 0.4606003761291504,
+      "output_path": "006_S_4485_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_4713",
+      "status": "success",
+      "time": 0.7387773990631104,
+      "output_path": "006_S_4713_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6209",
+      "status": "success",
+      "time": 1.3770489692687988,
+      "output_path": "006_S_6209_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6234",
+      "status": "success",
+      "time": 0.4597465991973877,
+      "output_path": "006_S_6234_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6243",
+      "status": "success",
+      "time": 0.5055522918701172,
+      "output_path": "006_S_6243_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6252",
+      "status": "success",
+      "time": 0.8554236888885498,
+      "output_path": "006_S_6252_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6277",
+      "status": "success",
+      "time": 0.8082394599914551,
+      "output_path": "006_S_6277_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6291",
+      "status": "success",
+      "time": 0.9027948379516602,
+      "output_path": "006_S_6291_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6375",
+      "status": "success",
+      "time": 0.9373228549957275,
+      "output_path": "006_S_6375_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6441",
+      "status": "success",
+      "time": 1.341926097869873,
+      "output_path": "006_S_6441_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6500",
+      "status": "success",
+      "time": 1.2867157459259033,
+      "output_path": "006_S_6500_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6610",
+      "status": "success",
+      "time": 1.3751070499420166,
+      "output_path": "006_S_6610_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6651",
+      "status": "success",
+      "time": 1.3990178108215332,
+      "output_path": "006_S_6651_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6657",
+      "status": "success",
+      "time": 1.4847006797790527,
+      "output_path": "006_S_6657_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6672",
+      "status": "success",
+      "time": 0.4365959167480469,
+      "output_path": "006_S_6672_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6674",
+      "status": "success",
+      "time": 0.366377592086792,
+      "output_path": "006_S_6674_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6681",
+      "status": "success",
+      "time": 1.0715982913970947,
+      "output_path": "006_S_6681_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6682",
+      "status": "success",
+      "time": 1.2446701526641846,
+      "output_path": "006_S_6682_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6689",
+      "status": "success",
+      "time": 1.2410876750946045,
+      "output_path": "006_S_6689_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6696",
+      "status": "success",
+      "time": 0.875575065612793,
+      "output_path": "006_S_6696_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6727",
+      "status": "success",
+      "time": 1.243898868560791,
+      "output_path": "006_S_6727_mni.nii.gz"
+    },
+    {
+      "subject_id": "006_S_6770",
+      "status": "success",
+      "time": 1.0836155414581299,
+      "output_path": "006_S_6770_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_0101",
+      "status": "success",
+      "time": 0.9507501125335693,
+      "output_path": "007_S_0101_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_0128",
+      "status": "success",
+      "time": 1.0235424041748047,
+      "output_path": "007_S_0128_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_0293",
+      "status": "success",
+      "time": 1.2840030193328857,
+      "output_path": "007_S_0293_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_0316",
+      "status": "success",
+      "time": 0.8537874221801758,
+      "output_path": "007_S_0316_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_0344",
+      "status": "success",
+      "time": 0.9444174766540527,
+      "output_path": "007_S_0344_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_0414",
+      "status": "success",
+      "time": 1.5905060768127441,
+      "output_path": "007_S_0414_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_0698",
+      "status": "success",
+      "time": 1.1098945140838623,
+      "output_path": "007_S_0698_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_10075",
+      "status": "success",
+      "time": 0.7144606113433838,
+      "output_path": "007_S_10075_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_10258",
+      "status": "success",
+      "time": 0.5218205451965332,
+      "output_path": "007_S_10258_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_10467",
+      "status": "success",
+      "time": 0.9743258953094482,
+      "output_path": "007_S_10467_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_1206",
+      "status": "success",
+      "time": 1.773430585861206,
+      "output_path": "007_S_1206_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_1339",
+      "status": "success",
+      "time": 1.307013988494873,
+      "output_path": "007_S_1339_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_2394",
+      "status": "success",
+      "time": 1.2435081005096436,
+      "output_path": "007_S_2394_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_4272",
+      "status": "success",
+      "time": 1.0413036346435547,
+      "output_path": "007_S_4272_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_4387",
+      "status": "success",
+      "time": 1.5576212406158447,
+      "output_path": "007_S_4387_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_4467",
+      "status": "success",
+      "time": 1.377927541732788,
+      "output_path": "007_S_4467_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_4488",
+      "status": "success",
+      "time": 1.8604061603546143,
+      "output_path": "007_S_4488_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_4516",
+      "status": "success",
+      "time": 1.785191535949707,
+      "output_path": "007_S_4516_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_4568",
+      "status": "success",
+      "time": 2.048522710800171,
+      "output_path": "007_S_4568_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_4620",
+      "status": "success",
+      "time": 1.5286264419555664,
+      "output_path": "007_S_4620_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_4637",
+      "status": "success",
+      "time": 1.5560574531555176,
+      "output_path": "007_S_4637_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_5265",
+      "status": "success",
+      "time": 1.9788060188293457,
+      "output_path": "007_S_5265_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_6120",
+      "status": "success",
+      "time": 1.7706878185272217,
+      "output_path": "007_S_6120_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_6255",
+      "status": "success",
+      "time": 1.4233105182647705,
+      "output_path": "007_S_6255_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_6310",
+      "status": "success",
+      "time": 1.2899608612060547,
+      "output_path": "007_S_6310_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_6323",
+      "status": "success",
+      "time": 1.5626261234283447,
+      "output_path": "007_S_6323_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_6341",
+      "status": "success",
+      "time": 1.563429832458496,
+      "output_path": "007_S_6341_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_6421",
+      "status": "success",
+      "time": 1.3019108772277832,
+      "output_path": "007_S_6421_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_6455",
+      "status": "success",
+      "time": 1.326214075088501,
+      "output_path": "007_S_6455_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_6515",
+      "status": "success",
+      "time": 1.339803695678711,
+      "output_path": "007_S_6515_mni.nii.gz"
+    },
+    {
+      "subject_id": "007_S_6521",
+      "status": "success",
+      "time": 1.3539752960205078,
+      "output_path": "007_S_6521_mni.nii.gz"
+    },
+    {
+      "subject_id": "009_S_0751",
+      "status": "success",
+      "time": 0.9509117603302002,
+      "output_path": "009_S_0751_mni.nii.gz"
+    },
+    {
+      "subject_id": "009_S_0842",
+      "status": "success",
+      "time": 1.1747925281524658,
+      "output_path": "009_S_0842_mni.nii.gz"
+    },
+    {
+      "subject_id": "009_S_10280",
+      "status": "success",
+      "time": 1.2083539962768555,
+      "output_path": "009_S_10280_mni.nii.gz"
+    },
+    {
+      "subject_id": "009_S_1030",
+      "status": "success",
+      "time": 1.1086788177490234,
+      "output_path": "009_S_1030_mni.nii.gz"
+    },
+    {
+      "subject_id": "009_S_2208",
+      "status": "success",
+      "time": 0.8824882507324219,
+      "output_path": "009_S_2208_mni.nii.gz"
+    },
+    {
+      "subject_id": "009_S_4388",
+      "status": "success",
+      "time": 1.0876941680908203,
+      "output_path": "009_S_4388_mni.nii.gz"
+    },
+    {
+      "subject_id": "009_S_4543",
+      "status": "success",
+      "time": 1.0414280891418457,
+      "output_path": "009_S_4543_mni.nii.gz"
+    },
+    {
+      "subject_id": "009_S_4612",
+      "status": "success",
+      "time": 0.8860628604888916,
+      "output_path": "009_S_4612_mni.nii.gz"
+    },
+    {
+      "subject_id": "009_S_5176",
+      "status": "success",
+      "time": 0.999737024307251,
+      "output_path": "009_S_5176_mni.nii.gz"
+    },
+    {
+      "subject_id": "009_S_6163",
+      "status": "success",
+      "time": 1.0501861572265625,
+      "output_path": "009_S_6163_mni.nii.gz"
+    },
+    {
+      "subject_id": "009_S_6212",
+      "status": "success",
+      "time": 1.03973388671875,
+      "output_path": "009_S_6212_mni.nii.gz"
+    },
+    {
+      "subject_id": "009_S_6402",
+      "status": "success",
+      "time": 1.3985600471496582,
+      "output_path": "009_S_6402_mni.nii.gz"
+    },
+    {
+      "subject_id": "010_S_0419",
+      "status": "success",
+      "time": 5.677037715911865,
+      "output_path": "010_S_0419_mni.nii.gz"
+    },
+    {
+      "subject_id": "010_S_0420",
+      "status": "success",
+      "time": 0.38410449028015137,
+      "output_path": "010_S_0420_mni.nii.gz"
+    },
+    {
+      "subject_id": "010_S_10824",
+      "status": "success",
+      "time": 4.079484462738037,
+      "output_path": "010_S_10824_mni.nii.gz"
+    },
+    {
+      "subject_id": "010_S_10825",
+      "status": "success",
+      "time": 4.1882171630859375,
+      "output_path": "010_S_10825_mni.nii.gz"
+    },
+    {
+      "subject_id": "010_S_10839",
+      "status": "success",
+      "time": 4.104480743408203,
+      "output_path": "010_S_10839_mni.nii.gz"
+    },
+    {
+      "subject_id": "010_S_10857",
+      "status": "success",
+      "time": 0.9389848709106445,
+      "output_path": "010_S_10857_mni.nii.gz"
+    },
+    {
+      "subject_id": "010_S_10859",
+      "status": "success",
+      "time": 4.014572381973267,
+      "output_path": "010_S_10859_mni.nii.gz"
+    },
+    {
+      "subject_id": "010_S_10866",
+      "status": "success",
+      "time": 3.990415573120117,
+      "output_path": "010_S_10866_mni.nii.gz"
+    },
+    {
+      "subject_id": "010_S_10867",
+      "status": "success",
+      "time": 4.171991348266602,
+      "output_path": "010_S_10867_mni.nii.gz"
+    },
+    {
+      "subject_id": "010_S_10868",
+      "status": "success",
+      "time": 4.103773593902588,
+      "output_path": "010_S_10868_mni.nii.gz"
+    },
+    {
+      "subject_id": "010_S_10869",
+      "status": "success",
+      "time": 4.0581042766571045,
+      "output_path": "010_S_10869_mni.nii.gz"
+    },
+    {
+      "subject_id": "010_S_4345",
+      "status": "success",
+      "time": 0.39890575408935547,
+      "output_path": "010_S_4345_mni.nii.gz"
+    },
+    {
+      "subject_id": "010_S_6748",
+      "status": "success",
+      "time": 4.02009391784668,
+      "output_path": "010_S_6748_mni.nii.gz"
+    },
+    {
+      "subject_id": "011_S_0021",
+      "status": "success",
+      "time": 0.7292649745941162,
+      "output_path": "011_S_0021_mni.nii.gz"
+    },
+    {
+      "subject_id": "011_S_10041",
+      "status": "success",
+      "time": 0.8133707046508789,
+      "output_path": "011_S_10041_mni.nii.gz"
+    },
+    {
+      "subject_id": "011_S_10257",
+      "status": "success",
+      "time": 6.801806926727295,
+      "output_path": "011_S_10257_mni.nii.gz"
+    },
+    {
+      "subject_id": "011_S_10261",
+      "status": "success",
+      "time": 0.8467886447906494,
+      "output_path": "011_S_10261_mni.nii.gz"
+    },
+    {
+      "subject_id": "011_S_10296",
+      "status": "success",
+      "time": 1.2803986072540283,
+      "output_path": "011_S_10296_mni.nii.gz"
+    },
+    {
+      "subject_id": "011_S_10359",
+      "status": "success",
+      "time": 0.7020022869110107,
+      "output_path": "011_S_10359_mni.nii.gz"
+    },
+    {
+      "subject_id": "011_S_10371",
+      "status": "success",
+      "time": 1.6599397659301758,
+      "output_path": "011_S_10371_mni.nii.gz"
+    },
+    {
+      "subject_id": "011_S_10384",
+      "status": "success",
+      "time": 1.115811824798584,
+      "output_path": "011_S_10384_mni.nii.gz"
+    },
+    {
+      "subject_id": "011_S_10483",
+      "status": "success",
+      "time": 1.4159469604492188,
+      "output_path": "011_S_10483_mni.nii.gz"
+    },
+    {
+      "subject_id": "011_S_4105",
+      "status": "success",
+      "time": 1.3592863082885742,
+      "output_path": "011_S_4105_mni.nii.gz"
+    },
+    {
+      "subject_id": "011_S_4278",
+      "status": "success",
+      "time": 1.3955233097076416,
+      "output_path": "011_S_4278_mni.nii.gz"
+    },
+    {
+      "subject_id": "014_S_6437",
+      "status": "success",
+      "time": 1.8575348854064941,
+      "output_path": "014_S_6437_mni.nii.gz"
+    },
+    {
+      "subject_id": "014_S_6502",
+      "status": "success",
+      "time": 1.1133770942687988,
+      "output_path": "014_S_6502_mni.nii.gz"
+    },
+    {
+      "subject_id": "014_S_6522",
+      "status": "success",
+      "time": 1.0600125789642334,
+      "output_path": "014_S_6522_mni.nii.gz"
+    },
+    {
+      "subject_id": "014_S_6765",
+      "status": "success",
+      "time": 1.5760281085968018,
+      "output_path": "014_S_6765_mni.nii.gz"
+    },
+    {
+      "subject_id": "014_S_6920",
+      "status": "success",
+      "time": 0.40291619300842285,
+      "output_path": "014_S_6920_mni.nii.gz"
+    },
+    {
+      "subject_id": "027_S_6317",
+      "status": "success",
+      "time": 1.0935230255126953,
+      "output_path": "027_S_6317_mni.nii.gz"
+    },
+    {
+      "subject_id": "027_S_6327",
+      "status": "success",
+      "time": 1.3009119033813477,
+      "output_path": "027_S_6327_mni.nii.gz"
+    },
+    {
+      "subject_id": "027_S_6370",
+      "status": "success",
+      "time": 1.1012768745422363,
+      "output_path": "027_S_6370_mni.nii.gz"
+    },
+    {
+      "subject_id": "027_S_6463",
+      "status": "success",
+      "time": 1.3284008502960205,
+      "output_path": "027_S_6463_mni.nii.gz"
+    },
+    {
+      "subject_id": "027_S_6516",
+      "status": "success",
+      "time": 0.9508073329925537,
+      "output_path": "027_S_6516_mni.nii.gz"
+    },
+    {
+      "subject_id": "027_S_6577",
+      "status": "success",
+      "time": 0.9674670696258545,
+      "output_path": "027_S_6577_mni.nii.gz"
+    },
+    {
+      "subject_id": "099_S_6476",
+      "status": "success",
+      "time": 1.6208484172821045,
+      "output_path": "099_S_6476_mni.nii.gz"
+    },
+    {
+      "subject_id": "099_S_6632",
+      "status": "success",
+      "time": 1.4738681316375732,
+      "output_path": "099_S_6632_mni.nii.gz"
+    },
+    {
+      "subject_id": "099_S_6691",
+      "status": "success",
+      "time": 1.2611148357391357,
+      "output_path": "099_S_6691_mni.nii.gz"
+    },
+    {
+      "subject_id": "100_S_0069",
+      "status": "success",
+      "time": 1.7112228870391846,
+      "output_path": "100_S_0069_mni.nii.gz"
+    },
+    {
+      "subject_id": "100_S_10028",
+      "status": "success",
+      "time": 1.8114824295043945,
+      "output_path": "100_S_10028_mni.nii.gz"
+    },
+    {
+      "subject_id": "100_S_10029",
+      "status": "success",
+      "time": 1.470078945159912,
+      "output_path": "100_S_10029_mni.nii.gz"
+    },
+    {
+      "subject_id": "100_S_10034",
+      "status": "success",
+      "time": 0.3884541988372803,
+      "output_path": "100_S_10034_mni.nii.gz"
+    },
+    {
+      "subject_id": "100_S_10036",
+      "status": "success",
+      "time": 1.6037795543670654,
+      "output_path": "100_S_10036_mni.nii.gz"
+    },
+    {
+      "subject_id": "100_S_10091",
+      "status": "success",
+      "time": 1.830261468887329,
+      "output_path": "100_S_10091_mni.nii.gz"
+    },
+    {
+      "subject_id": "100_S_10108",
+      "status": "success",
+      "time": 1.3370234966278076,
+      "output_path": "100_S_10108_mni.nii.gz"
+    },
+    {
+      "subject_id": "100_S_10109",
+      "status": "success",
+      "time": 1.833648681640625,
+      "output_path": "100_S_10109_mni.nii.gz"
+    },
+    {
+      "subject_id": "100_S_10232",
+      "status": "success",
+      "time": 1.9529197216033936,
+      "output_path": "100_S_10232_mni.nii.gz"
+    },
+    {
+      "subject_id": "100_S_10319",
+      "status": "success",
+      "time": 1.417973518371582,
+      "output_path": "100_S_10319_mni.nii.gz"
+    },
+    {
+      "subject_id": "100_S_10356",
+      "status": "success",
+      "time": 1.697603702545166,
+      "output_path": "100_S_10356_mni.nii.gz"
+    },
+    {
+      "subject_id": "100_S_4469",
+      "status": "success",
+      "time": 0.7743387222290039,
+      "output_path": "100_S_4469_mni.nii.gz"
+    },
+    {
+      "subject_id": "100_S_4556",
+      "status": "success",
+      "time": 1.0117957592010498,
+      "output_path": "100_S_4556_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_10169",
+      "status": "success",
+      "time": 0.9648160934448242,
+      "output_path": "941_S_10169_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_10198",
+      "status": "success",
+      "time": 3.4169037342071533,
+      "output_path": "941_S_10198_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_10212",
+      "status": "success",
+      "time": 1.0180518627166748,
+      "output_path": "941_S_10212_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_10279",
+      "status": "success",
+      "time": 3.324477195739746,
+      "output_path": "941_S_10279_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_4036",
+      "status": "success",
+      "time": 1.362769365310669,
+      "output_path": "941_S_4036_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_4100",
+      "status": "success",
+      "time": 1.41798996925354,
+      "output_path": "941_S_4100_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_4187",
+      "status": "success",
+      "time": 1.4997892379760742,
+      "output_path": "941_S_4187_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_4292",
+      "status": "success",
+      "time": 0.684506893157959,
+      "output_path": "941_S_4292_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_4365",
+      "status": "success",
+      "time": 1.6407442092895508,
+      "output_path": "941_S_4365_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_4376",
+      "status": "success",
+      "time": 1.185051441192627,
+      "output_path": "941_S_4376_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_5124",
+      "status": "success",
+      "time": 1.3457679748535156,
+      "output_path": "941_S_5124_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_5193",
+      "status": "success",
+      "time": 1.3041977882385254,
+      "output_path": "941_S_5193_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6044",
+      "status": "success",
+      "time": 1.728001594543457,
+      "output_path": "941_S_6044_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6052",
+      "status": "success",
+      "time": 1.0120325088500977,
+      "output_path": "941_S_6052_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6054",
+      "status": "success",
+      "time": 1.485978126525879,
+      "output_path": "941_S_6054_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6058",
+      "status": "success",
+      "time": 1.640401840209961,
+      "output_path": "941_S_6058_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6068",
+      "status": "success",
+      "time": 1.7372972965240479,
+      "output_path": "941_S_6068_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6080",
+      "status": "success",
+      "time": 1.3681528568267822,
+      "output_path": "941_S_6080_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6094",
+      "status": "success",
+      "time": 0.9656226634979248,
+      "output_path": "941_S_6094_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6254",
+      "status": "success",
+      "time": 1.1671547889709473,
+      "output_path": "941_S_6254_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6333",
+      "status": "success",
+      "time": 1.2772507667541504,
+      "output_path": "941_S_6333_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6345",
+      "status": "success",
+      "time": 1.9531662464141846,
+      "output_path": "941_S_6345_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6384",
+      "status": "success",
+      "time": 1.4403958320617676,
+      "output_path": "941_S_6384_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6422",
+      "status": "success",
+      "time": 1.5376255512237549,
+      "output_path": "941_S_6422_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6454",
+      "status": "success",
+      "time": 1.3708088397979736,
+      "output_path": "941_S_6454_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6471",
+      "status": "success",
+      "time": 1.5066637992858887,
+      "output_path": "941_S_6471_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6499",
+      "status": "success",
+      "time": 1.1300973892211914,
+      "output_path": "941_S_6499_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6514",
+      "status": "success",
+      "time": 1.282282829284668,
+      "output_path": "941_S_6514_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6546",
+      "status": "success",
+      "time": 1.523590087890625,
+      "output_path": "941_S_6546_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6570",
+      "status": "success",
+      "time": 1.4028759002685547,
+      "output_path": "941_S_6570_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6574",
+      "status": "success",
+      "time": 1.7067761421203613,
+      "output_path": "941_S_6574_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6575",
+      "status": "success",
+      "time": 1.4504849910736084,
+      "output_path": "941_S_6575_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6580",
+      "status": "success",
+      "time": 1.333080768585205,
+      "output_path": "941_S_6580_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6581",
+      "status": "success",
+      "time": 1.0808773040771484,
+      "output_path": "941_S_6581_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6803",
+      "status": "success",
+      "time": 1.3541827201843262,
+      "output_path": "941_S_6803_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6854",
+      "status": "success",
+      "time": 1.405268669128418,
+      "output_path": "941_S_6854_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6962",
+      "status": "success",
+      "time": 0.8193480968475342,
+      "output_path": "941_S_6962_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_6998",
+      "status": "success",
+      "time": 0.8466832637786865,
+      "output_path": "941_S_6998_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_7041",
+      "status": "success",
+      "time": 1.2877440452575684,
+      "output_path": "941_S_7041_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_7046",
+      "status": "success",
+      "time": 1.6298909187316895,
+      "output_path": "941_S_7046_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_7051",
+      "status": "success",
+      "time": 1.3625538349151611,
+      "output_path": "941_S_7051_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_7074",
+      "status": "success",
+      "time": 1.0601320266723633,
+      "output_path": "941_S_7074_mni.nii.gz"
+    },
+    {
+      "subject_id": "941_S_7085",
+      "status": "success",
+      "time": 0.9822070598602295,
+      "output_path": "941_S_7085_mni.nii.gz"
+    }
+  ]
+}

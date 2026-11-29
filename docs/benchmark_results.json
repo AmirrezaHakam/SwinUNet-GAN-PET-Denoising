@@ -1,0 +1,136 @@
+{
+  "system_info": {
+    "os": "Windows 10 (build 10.0.26200)",
+    "os_platform_string": "Windows-10-10.0.26200-SP0",
+    "python_version": "3.11.9",
+    "torch_version": "2.9.1+cu128",
+    "cuda_version": "12.8",
+    "cudnn_version": 91002,
+    "cpu_model": "13th Gen Intel(R) Core(TM) i7-13650HX",
+    "cpu_physical_cores": 14,
+    "cpu_logical_cores": 20,
+    "ram_total_gb": 31.71,
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_vram_total_gb": 7.996,
+    "gpu_compute_capability": "8.9",
+    "gpu_multiprocessor_count": 24
+  },
+  "phase2_generator": {
+    "params": {
+      "total_params": 34425589,
+      "trainable_params": 34425589
+    },
+    "flops": {
+      "input_shape": [
+        1,
+        1,
+        256,
+        256
+      ],
+      "total_flops": 21922381824,
+      "gflops": 21.922381824,
+      "macs_approx": 10961190912.0,
+      "gmacs_approx": 10.961190912
+    },
+    "inference": {
+      "input_shape": [
+        1,
+        1,
+        256,
+        256
+      ],
+      "warmup_iters": 50,
+      "timed_iters": 200,
+      "mean_ms": 15.449010501324665,
+      "std_ms": 2.2739869604174756,
+      "min_ms": 12.849000020651147,
+      "max_ms": 23.820600006729364,
+      "median_ms": 14.764899999136105,
+      "throughput_fps": 64.72906468114937,
+      "peak_vram_mb": 359.01318359375
+    }
+  },
+  "phase3_generator": {
+    "params": {
+      "total_params": 34425589,
+      "trainable_params": 34425589
+    },
+    "flops": {
+      "input_shape": [
+        1,
+        1,
+        256,
+        256
+      ],
+      "total_flops": 21922381824,
+      "gflops": 21.922381824,
+      "macs_approx": 10961190912.0,
+      "gmacs_approx": 10.961190912
+    },
+    "inference": {
+      "input_shape": [
+        1,
+        1,
+        256,
+        256
+      ],
+      "warmup_iters": 50,
+      "timed_iters": 200,
+      "mean_ms": 14.526848999084905,
+      "std_ms": 1.400909128538886,
+      "min_ms": 12.815299996873364,
+      "max_ms": 20.861600001808256,
+      "median_ms": 14.088999989326112,
+      "throughput_fps": 68.83805290899585,
+      "peak_vram_mb": 359.01318359375
+    }
+  },
+  "phase3_discriminator": {
+    "params": {
+      "total_params": 2763713,
+      "trainable_params": 2763713
+    },
+    "flops": {
+      "input_shape": [
+        1,
+        2,
+        256,
+        256
+      ],
+      "total_flops": 6260064256,
+      "gflops": 6.260064256,
+      "macs_approx": 3130032128.0,
+      "gmacs_approx": 3.130032128
+    },
+    "inference": {
+      "input_shape": [
+        1,
+        2,
+        256,
+        256
+      ],
+      "warmup_iters": 50,
+      "timed_iters": 200,
+      "mean_ms": 1.0862864999216981,
+      "std_ms": 0.10882513540132151,
+      "min_ms": 0.9991000115405768,
+      "max_ms": 1.6155000193975866,
+      "median_ms": 1.039499999023974,
+      "throughput_fps": 920.5674562577019,
+      "peak_vram_mb": 335.45458984375
+    }
+  },
+  "phase3_full_pipeline": {
+    "description": "Generator forward + concat(input,fake) + Discriminator forward",
+    "mean_ms": 15.406818499905057,
+    "std_ms": 1.6973920145584598,
+    "min_ms": 13.702399999601766,
+    "max_ms": 22.095699998317286,
+    "median_ms": 14.818800002103671,
+    "throughput_fps": 64.90632702696942,
+    "peak_vram_mb": 360.63818359375,
+    "warmup_iters": 50,
+    "timed_iters": 200
+  }
+}

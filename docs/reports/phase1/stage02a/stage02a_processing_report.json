@@ -1,0 +1,1292 @@
+{
+    "stage": "Stage 02a - Geometric Resampling (Nilearn)",
+    "total_files": 256,
+    "successful": 256,
+    "failed": 0,
+    "corrections": {
+        "standard_resampling": 256,
+        "auto_centered_resampling": 0
+    },
+    "results": [
+        {
+            "id": "002_S_0413.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_0685.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_0729.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_1155.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_1261.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_1268.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_1280.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_2010.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_2043.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_2073.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_4171.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_4213.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_4225.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_4229.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "002_S_4237.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_4262.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_4270.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_4447.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_4473.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_4521.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_4654.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_4746.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_4799.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_5178.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_5230.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_6007.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_6009.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_6030.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_6053.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_6103.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_6404.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_6456.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_6652.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "002_S_6695.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "003_S_0907.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_0908.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_0981.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_10042.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_10073.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_10082.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_10426.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_1057.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_10593.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_10622.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_1074.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_1122.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_2374.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_4081.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_4119.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_4136.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_4288.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_4350.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_4354.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_4441.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_4555.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_4644.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_4872.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_4900.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_5130.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_5154.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6014.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6067.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6158.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6256.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6258.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6259.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6260.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6264.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6268.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6307.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6432.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6479.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6606.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6644.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6833.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6915.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6924.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6954.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_6996.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "003_S_7010.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "005_S_10205.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "005_S_10237.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "005_S_10240.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "005_S_10288.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "005_S_10300.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "005_S_10302.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "005_S_10421.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "005_S_10446.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "005_S_10646.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "005_S_10658.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "005_S_10805.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "005_S_4168.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "005_S_6084.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "005_S_6427.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "006_S_0498.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "006_S_0731.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "006_S_10504.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "006_S_4485.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "006_S_4713.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "006_S_6209.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "006_S_6234.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "006_S_6243.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "006_S_6252.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "006_S_6277.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "006_S_6291.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "006_S_6375.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "006_S_6441.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "006_S_6500.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "006_S_6610.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "006_S_6651.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "006_S_6657.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "006_S_6672.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "006_S_6674.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "006_S_6681.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "006_S_6682.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "006_S_6689.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "006_S_6696.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "006_S_6727.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "006_S_6770.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "007_S_0101.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_0128.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_0293.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_0316.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_0344.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_0414.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_0698.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_10075.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_10258.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_10467.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_1206.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_1339.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_2394.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_4272.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_4387.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_4467.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_4488.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_4516.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_4568.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_4620.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_4637.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_5265.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_6120.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_6255.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_6310.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_6323.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_6341.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_6421.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_6455.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_6515.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "007_S_6521.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "009_S_0751.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "009_S_0842.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "009_S_10280.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "009_S_1030.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "009_S_2208.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "009_S_4388.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "009_S_4543.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "009_S_4612.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "009_S_5176.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "009_S_6163.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "009_S_6212.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "009_S_6402.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "010_S_0419.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "010_S_0420.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "010_S_10824.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "010_S_10825.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "010_S_10839.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "010_S_10857.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "010_S_10859.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "010_S_10866.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "010_S_10867.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "010_S_10868.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "010_S_10869.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "010_S_4345.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "010_S_6748.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "011_S_0021.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "011_S_10041.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "011_S_10257.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "011_S_10261.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "011_S_10296.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "011_S_10359.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "011_S_10371.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "011_S_10384.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "011_S_10483.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "011_S_4105.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "011_S_4278.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "014_S_6437.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "014_S_6502.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "014_S_6522.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "014_S_6765.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "014_S_6920.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "027_S_6317.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "027_S_6327.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "027_S_6370.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "027_S_6463.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "027_S_6516.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "027_S_6577.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "099_S_6476.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "099_S_6632.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "099_S_6691.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "100_S_0069.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "100_S_10028.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "100_S_10029.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "100_S_10034.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "100_S_10036.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "100_S_10091.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "100_S_10108.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "100_S_10109.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "100_S_10232.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "100_S_10319.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "100_S_10356.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "100_S_4469.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "100_S_4556.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_10169.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "941_S_10198.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_10212.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_10279.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_4036.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_4100.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_4187.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_4292.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_4365.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_4376.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_5124.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_5193.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6044.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6052.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6054.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6058.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6068.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6080.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6094.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6254.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6333.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6345.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6384.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6422.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6454.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6471.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6499.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6514.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6546.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6570.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6574.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6575.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6580.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6581.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6803.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6854.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6962.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_6998.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_7041.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "941_S_7046.nii",
+            "status": "success",
+            "note": "Success (Standard)"
+        },
+        {
+            "id": "941_S_7051.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "941_S_7074.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        },
+        {
+            "id": "941_S_7085.nii",
+            "status": "success",
+            "note": "Success (Auto-Centered)"
+        }
+    ]
+}

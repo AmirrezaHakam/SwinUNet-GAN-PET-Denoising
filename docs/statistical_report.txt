@@ -1,0 +1,164 @@
+==========================================================================================
+STATISTICAL ANALYSIS REPORT FOR THESIS CHAPTER 4
+PET Image Enhancement: Phase 2 vs Phase 3 Comparison
+==========================================================================================
+
+Report Generated: 2026-07-13 12:36:51
+Comparing: Phase 2 (Swin-UNet Baseline) vs Phase 3 (GAN Refinement)
+Dataset: ADNI Brain PET Images at DRF=20 (5% dose)
+
+==========================================================================================
+DATASET VERIFICATION
+==========================================================================================
+
+Phase 2 Test Set:
+  - Unique Test Subjects: 19
+  - Total Test Slices: 126
+  - Average Slices per Subject: 6.6
+
+Phase 3 Test Set:
+  - Total Slices (All): 126
+  - Brain-only Slices: 125
+  - Background Slices: 1
+
+==========================================================================================
+DESCRIPTIVE STATISTICS (Mean ± SD [Min, Max])
+==========================================================================================
+
+
+Phase 2 (Swin-UNet Baseline):
+  Sample Size: 126 slices
+  PSNR:  22.7798 ± 2.7973 dB  [19.6654, 52.6987]
+  SSIM:  0.8571 ± 0.0286  [0.7129, 0.9720]
+  RMSE:  0.074367 ± 0.009384  [0.002318, 0.103928]
+  MAE:   0.043290 ± 0.006128  [0.001711, 0.079830]
+
+Phase 3 (GAN Refinement - Brain Only):
+  Sample Size: 125 slices
+  PSNR:  30.6288 ± 2.0421 dB  [20.2556, 34.7711]
+  SSIM:  0.9406 ± 0.0254  [0.7556, 0.9691]
+  RMSE:  0.030317 ± 0.008714  [0.018258, 0.097100]
+  MAE:   0.019215 ± 0.006466  [0.011786, 0.072195]
+
+Phase 3 (GAN Refinement - All Slices):
+  Sample Size: 126 slices
+  PSNR:  30.8345 ± 3.0769 dB  [20.2556, 56.5448]
+  SSIM:  0.9409 ± 0.0255  [0.7556, 0.9803]
+  RMSE:  0.030088 ± 0.009051  [0.001489, 0.097100]
+  MAE:   0.019074 ± 0.006632  [0.001401, 0.072195]
+
+==========================================================================================
+PAIRED STATISTICAL TESTS (Phase 2 vs Phase 3)
+==========================================================================================
+
+Testing: H₀ (null hypothesis): Phase 2 = Phase 3 vs H₁: Phase 2 ≠ Phase 3
+Significance Level: α = 0.05
+Note: Paired tests use minimum sample size (n=125) for fair comparison
+
+
+PSNR:
+  Paired t-test:
+    t-statistic:  23.812207
+    p-value:     4.367454e-48
+    Result:      ✓ SIGNIFICANT (p < 0.05) - Reject H₀
+
+  Wilcoxon Signed-Rank Test (non-parametric):
+    W-statistic: 126.000000
+    p-value:     5.928014e-21
+    Result:      ✓ SIGNIFICANT (p < 0.05)
+
+  Effect Size (Cohen's d):    3.194287
+    Interpretation: LARGE effect size
+
+  95% Confidence Interval for Improvement:
+    [CI Low, CI High]: [  7.187895,   8.491143]
+    Mean Improvement:   7.839519
+
+SSIM:
+  Paired t-test:
+    t-statistic:  29.339532
+    p-value:     1.222995e-57
+    Result:      ✓ SIGNIFICANT (p < 0.05) - Reject H₀
+
+  Wilcoxon Signed-Rank Test (non-parametric):
+    W-statistic: 130.000000
+    p-value:     6.509260e-21
+    Result:      ✓ SIGNIFICANT (p < 0.05)
+
+  Effect Size (Cohen's d):    3.086451
+    Interpretation: LARGE effect size
+
+  95% Confidence Interval for Improvement:
+    [CI Low, CI High]: [  0.077967,   0.089248]
+    Mean Improvement:   0.083608
+
+RMSE:
+  Paired t-test:
+    t-statistic: -37.861748
+    p-value:     5.413397e-70
+    Result:      ✓ SIGNIFICANT (p < 0.05) - Reject H₀
+
+  Wilcoxon Signed-Rank Test (non-parametric):
+    W-statistic:  59.000000
+    p-value:     1.219771e-21
+    Result:      ✓ SIGNIFICANT (p < 0.05)
+
+  Effect Size (Cohen's d):   -4.855747
+    Interpretation: LARGE effect size
+
+  95% Confidence Interval for Improvement:
+    [CI Low, CI High]: [ -0.046279,  -0.041680]
+    Mean Improvement:  -0.043979
+
+MAE:
+  Paired t-test:
+    t-statistic: -27.732931
+    p-value:     5.273873e-55
+    Result:      ✓ SIGNIFICANT (p < 0.05) - Reject H₀
+
+  Wilcoxon Signed-Rank Test (non-parametric):
+    W-statistic: 208.000000
+    p-value:     3.956656e-20
+    Result:      ✓ SIGNIFICANT (p < 0.05)
+
+  Effect Size (Cohen's d):   -3.814568
+    Interpretation: LARGE effect size
+
+  95% Confidence Interval for Improvement:
+    [CI Low, CI High]: [ -0.025792,  -0.022356]
+    Mean Improvement:  -0.024074
+
+==========================================================================================
+SUMMARY OF IMPROVEMENTS (Phase 3 vs Phase 2)
+==========================================================================================
+
+┌─────────────────────────────────────────────────────────────────────────────────────────┐
+│ Metric │  Phase 2    │  Phase 3    │  Absolute   │ Percentage  │    p-value    │  Sig. │
+├─────────────────────────────────────────────────────────────────────────────────────────┤
+│ PSNR   │   22.7798  │   30.6288  │   +7.8490  │    +34.46%  │  4.367e-48  │  ✓  │
+│ SSIM   │    0.8571  │    0.9406  │   +0.0835  │     +9.75%  │  1.223e-57  │  ✓  │
+│ RMSE   │  0.074367  │  0.030317  │  -0.044050  │    +59.23%  │  5.413e-70  │  ✓  │
+│ MAE    │  0.043290  │  0.019215  │  -0.024075  │    +55.61%  │  5.274e-55  │  ✓  │
+└─────────────────────────────────────────────────────────────────────────────────────────┘
+
+Key Findings:
+  • PSNR improved by 34.46% (from 22.7798 to 30.6288 dB)
+  • SSIM improved by 9.75% (from 0.8571 to 0.9406)
+  • RMSE reduced by 59.23% (from 0.074367 to 0.030317)
+  • MAE reduced by 55.61% (from 0.043290 to 0.019215)
+  • All improvements are statistically significant (p < 0.05)
+
+==========================================================================================
+CONCLUSION
+==========================================================================================
+
+The GAN refinement approach (Phase 3) demonstrates statistically significant and
+clinically meaningful improvements over the baseline Swin-UNet model (Phase 2) across
+all four evaluation metrics. Large effect sizes (Cohen's d > 0.8) for PSNR and RMSE
+indicate substantial practical significance of the improvements.
+
+The hybrid two-stage training strategy (supervised learning followed by adversarial
+refinement) successfully enhances the visual quality and reconstruction accuracy of
+low-dose PET images (5% dose at DRF=20), making this approach promising for clinical
+application in dose-reduction protocols.
+==========================================================================================

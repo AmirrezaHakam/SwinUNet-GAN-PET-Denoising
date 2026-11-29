@@ -1,0 +1,33 @@
+{
+  "stage": "stage02d_resampling",
+  "timestamp": "2025-11-27T16:05:02.490797",
+  "configuration": {
+    "target_resolution": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "target_shape": [
+      91,
+      109,
+      91
+    ],
+    "interpolation_order": 1,
+    "interpolation_method": "trilinear"
+  },
+  "summary": {
+    "total_subjects": 256,
+    "successful": 256,
+    "failed": 0,
+    "success_rate": "100.0%",
+    "total_output_size_mb": 236.48,
+    "total_output_size_gb": 0.23,
+    "processing_time_seconds": 61.6
+  },
+  "details": [
+    {
+      "status": "success",
+      "subject_id": "002_S_0413",
+      "stats": {
+        "original_shape": [
+          

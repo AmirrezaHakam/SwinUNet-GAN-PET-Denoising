@@ -1,0 +1,18 @@
+# Phase 1: PET Preprocessing Pipeline Configuration
+paths:
+  raw_data_dir: "data/raw"
+  output_base_dir: "data/processed"
+  metadata_csv: "data/raw/metadata.csv"
+
+processing:
+  parallel_processing: true
+  n_workers: 4
+  target_spacing: [2.0, 2.0, 2.0]
+  interpolation: "linear"
+  clip_percentile: 99.5
+  normalization: "minmax"
+  dose_reduction_factor: 20
+  train_ratio: 0.80
+  val_ratio: 0.10
+  test_ratio: 0.10
+  seed: 42

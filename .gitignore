@@ -1,0 +1,72 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE & OS artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Secrets & environment variables
+.env
+.env.*
+*.pem
+*.key
+
+# PyTorch checkpoints & model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Medical imaging data & raw datasets
+*.nii
+*.nii.gz
+*.dcm
+*.ima
+*.h5
+*.hdf5
+*.npy
+*.npz
+/data/
+
+# Experiment artifacts, logs & experiment tracking
+/experiments/
+/logs/
+*.log
+wandb/
+runs/
+lightning_logs/
+/thesis_visual_assets_packaged/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/

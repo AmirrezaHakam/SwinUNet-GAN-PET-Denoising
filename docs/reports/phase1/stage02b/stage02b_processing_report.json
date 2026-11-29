@@ -1,0 +1,1550 @@
+{
+    "stage": "Stage 02b",
+    "timestamp": "2025-12-07T18:58:26.940927",
+    "config": {
+        "cleanup_level": 2
+    },
+    "summary": {
+        "total": 256,
+        "success": 256,
+        "failed": 0
+    },
+    "results": [
+        {
+            "id": "002_S_0413",
+            "status": "success",
+            "input_file": "002_S_0413_resampled.nii.gz",
+            "duration_sec": 4.29
+        },
+        {
+            "id": "002_S_0685",
+            "status": "success",
+            "input_file": "002_S_0685_resampled.nii.gz",
+            "duration_sec": 3.47
+        },
+        {
+            "id": "002_S_0729",
+            "status": "success",
+            "input_file": "002_S_0729_resampled.nii.gz",
+            "duration_sec": 3.88
+        },
+        {
+            "id": "002_S_1155",
+            "status": "success",
+            "input_file": "002_S_1155_resampled.nii.gz",
+            "duration_sec": 5.39
+        },
+        {
+            "id": "002_S_1261",
+            "status": "success",
+            "input_file": "002_S_1261_resampled.nii.gz",
+            "duration_sec": 4.93
+        },
+        {
+            "id": "002_S_1268",
+            "status": "success",
+            "input_file": "002_S_1268_resampled.nii.gz",
+            "duration_sec": 5.09
+        },
+        {
+            "id": "002_S_1280",
+            "status": "success",
+            "input_file": "002_S_1280_resampled.nii.gz",
+            "duration_sec": 5.36
+        },
+        {
+            "id": "002_S_2010",
+            "status": "success",
+            "input_file": "002_S_2010_resampled.nii.gz",
+            "duration_sec": 4.66
+        },
+        {
+            "id": "002_S_2043",
+            "status": "success",
+            "input_file": "002_S_2043_resampled.nii.gz",
+            "duration_sec": 4.58
+        },
+        {
+            "id": "002_S_2073",
+            "status": "success",
+            "input_file": "002_S_2073_resampled.nii.gz",
+            "duration_sec": 4.7
+        },
+        {
+            "id": "002_S_4171",
+            "status": "success",
+            "input_file": "002_S_4171_resampled.nii.gz",
+            "duration_sec": 4.66
+        },
+        {
+            "id": "002_S_4213",
+            "status": "success",
+            "input_file": "002_S_4213_resampled.nii.gz",
+            "duration_sec": 5.07
+        },
+        {
+            "id": "002_S_4225",
+            "status": "success",
+            "input_file": "002_S_4225_resampled.nii.gz",
+            "duration_sec": 4.91
+        },
+        {
+            "id": "002_S_4229",
+            "status": "success",
+            "input_file": "002_S_4229_resampled.nii.gz",
+            "duration_sec": 4.61
+        },
+        {
+            "id": "002_S_4237",
+            "status": "success",
+            "input_file": "002_S_4237_resampled.nii.gz",
+            "duration_sec": 4.62
+        },
+        {
+            "id": "002_S_4262",
+            "status": "success",
+            "input_file": "002_S_4262_resampled.nii.gz",
+            "duration_sec": 4.54
+        },
+        {
+            "id": "002_S_4270",
+            "status": "success",
+            "input_file": "002_S_4270_resampled.nii.gz",
+            "duration_sec": 4.57
+        },
+        {
+            "id": "002_S_4447",
+            "status": "success",
+            "input_file": "002_S_4447_resampled.nii.gz",
+            "duration_sec": 4.36
+        },
+        {
+            "id": "002_S_4473",
+            "status": "success",
+            "input_file": "002_S_4473_resampled.nii.gz",
+            "duration_sec": 4.3
+        },
+        {
+            "id": "002_S_4521",
+            "status": "success",
+            "input_file": "002_S_4521_resampled.nii.gz",
+            "duration_sec": 4.26
+        },
+        {
+            "id": "002_S_4654",
+            "status": "success",
+            "input_file": "002_S_4654_resampled.nii.gz",
+            "duration_sec": 4.25
+        },
+        {
+            "id": "002_S_4746",
+            "status": "success",
+            "input_file": "002_S_4746_resampled.nii.gz",
+            "duration_sec": 4.38
+        },
+        {
+            "id": "002_S_4799",
+            "status": "success",
+            "input_file": "002_S_4799_resampled.nii.gz",
+            "duration_sec": 4.25
+        },
+        {
+            "id": "002_S_5178",
+            "status": "success",
+            "input_file": "002_S_5178_resampled.nii.gz",
+            "duration_sec": 3.69
+        },
+        {
+            "id": "002_S_5230",
+            "status": "success",
+            "input_file": "002_S_5230_resampled.nii.gz",
+            "duration_sec": 3.57
+        },
+        {
+            "id": "002_S_6007",
+            "status": "success",
+            "input_file": "002_S_6007_resampled.nii.gz",
+            "duration_sec": 4.84
+        },
+        {
+            "id": "002_S_6009",
+            "status": "success",
+            "input_file": "002_S_6009_resampled.nii.gz",
+            "duration_sec": 3.21
+        },
+        {
+            "id": "002_S_6030",
+            "status": "success",
+            "input_file": "002_S_6030_resampled.nii.gz",
+            "duration_sec": 3.34
+        },
+        {
+            "id": "002_S_6053",
+            "status": "success",
+            "input_file": "002_S_6053_resampled.nii.gz",
+            "duration_sec": 5.74
+        },
+        {
+            "id": "002_S_6103",
+            "status": "success",
+            "input_file": "002_S_6103_resampled.nii.gz",
+            "duration_sec": 5.41
+        },
+        {
+            "id": "002_S_6404",
+            "status": "success",
+            "input_file": "002_S_6404_resampled.nii.gz",
+            "duration_sec": 4.96
+        },
+        {
+            "id": "002_S_6456",
+            "status": "success",
+            "input_file": "002_S_6456_resampled.nii.gz",
+            "duration_sec": 3.69
+        },
+        {
+            "id": "002_S_6652",
+            "status": "success",
+            "input_file": "002_S_6652_resampled.nii.gz",
+            "duration_sec": 3.23
+        },
+        {
+            "id": "002_S_6695",
+            "status": "success",
+            "input_file": "002_S_6695_resampled.nii.gz",
+            "duration_sec": 3.18
+        },
+        {
+            "id": "003_S_0907",
+            "status": "success",
+            "input_file": "003_S_0907_resampled.nii.gz",
+            "duration_sec": 3.8
+        },
+        {
+            "id": "003_S_0908",
+            "status": "success",
+            "input_file": "003_S_0908_resampled.nii.gz",
+            "duration_sec": 3.9
+        },
+        {
+            "id": "003_S_0981",
+            "status": "success",
+            "input_file": "003_S_0981_resampled.nii.gz",
+            "duration_sec": 3.8
+        },
+        {
+            "id": "003_S_10042",
+            "status": "success",
+            "input_file": "003_S_10042_resampled.nii.gz",
+            "duration_sec": 3.89
+        },
+        {
+            "id": "003_S_10073",
+            "status": "success",
+            "input_file": "003_S_10073_resampled.nii.gz",
+            "duration_sec": 3.85
+        },
+        {
+            "id": "003_S_10082",
+            "status": "success",
+            "input_file": "003_S_10082_resampled.nii.gz",
+            "duration_sec": 3.89
+        },
+        {
+            "id": "003_S_10426",
+            "status": "success",
+            "input_file": "003_S_10426_resampled.nii.gz",
+            "duration_sec": 3.86
+        },
+        {
+            "id": "003_S_1057",
+            "status": "success",
+            "input_file": "003_S_1057_resampled.nii.gz",
+            "duration_sec": 3.79
+        },
+        {
+            "id": "003_S_10593",
+            "status": "success",
+            "input_file": "003_S_10593_resampled.nii.gz",
+            "duration_sec": 3.9
+        },
+        {
+            "id": "003_S_10622",
+            "status": "success",
+            "input_file": "003_S_10622_resampled.nii.gz",
+            "duration_sec": 3.84
+        },
+        {
+            "id": "003_S_1074",
+            "status": "success",
+            "input_file": "003_S_1074_resampled.nii.gz",
+            "duration_sec": 3.83
+        },
+        {
+            "id": "003_S_1122",
+            "status": "success",
+            "input_file": "003_S_1122_resampled.nii.gz",
+            "duration_sec": 3.82
+        },
+        {
+            "id": "003_S_2374",
+            "status": "success",
+            "input_file": "003_S_2374_resampled.nii.gz",
+            "duration_sec": 3.84
+        },
+        {
+            "id": "003_S_4081",
+            "status": "success",
+            "input_file": "003_S_4081_resampled.nii.gz",
+            "duration_sec": 3.83
+        },
+        {
+            "id": "003_S_4119",
+            "status": "success",
+            "input_file": "003_S_4119_resampled.nii.gz",
+            "duration_sec": 3.86
+        },
+        {
+            "id": "003_S_4136",
+            "status": "success",
+            "input_file": "003_S_4136_resampled.nii.gz",
+            "duration_sec": 5.01
+        },
+        {
+            "id": "003_S_4288",
+            "status": "success",
+            "input_file": "003_S_4288_resampled.nii.gz",
+            "duration_sec": 5.35
+        },
+        {
+            "id": "003_S_4350",
+            "status": "success",
+            "input_file": "003_S_4350_resampled.nii.gz",
+            "duration_sec": 5.6
+        },
+        {
+            "id": "003_S_4354",
+            "status": "success",
+            "input_file": "003_S_4354_resampled.nii.gz",
+            "duration_sec": 5.69
+        },
+        {
+            "id": "003_S_4441",
+            "status": "success",
+            "input_file": "003_S_4441_resampled.nii.gz",
+            "duration_sec": 5.47
+        },
+        {
+            "id": "003_S_4555",
+            "status": "success",
+            "input_file": "003_S_4555_resampled.nii.gz",
+            "duration_sec": 5.49
+        },
+        {
+            "id": "003_S_4644",
+            "status": "success",
+            "input_file": "003_S_4644_resampled.nii.gz",
+            "duration_sec": 5.24
+        },
+        {
+            "id": "003_S_4872",
+            "status": "success",
+            "input_file": "003_S_4872_resampled.nii.gz",
+            "duration_sec": 5.43
+        },
+        {
+            "id": "003_S_4900",
+            "status": "success",
+            "input_file": "003_S_4900_resampled.nii.gz",
+            "duration_sec": 5.39
+        },
+        {
+            "id": "003_S_5130",
+            "status": "success",
+            "input_file": "003_S_5130_resampled.nii.gz",
+            "duration_sec": 5.45
+        },
+        {
+            "id": "003_S_5154",
+            "status": "success",
+            "input_file": "003_S_5154_resampled.nii.gz",
+            "duration_sec": 5.41
+        },
+        {
+            "id": "003_S_6014",
+            "status": "success",
+            "input_file": "003_S_6014_resampled.nii.gz",
+            "duration_sec": 5.66
+        },
+        {
+            "id": "003_S_6067",
+            "status": "success",
+            "input_file": "003_S_6067_resampled.nii.gz",
+            "duration_sec": 5.55
+        },
+        {
+            "id": "003_S_6158",
+            "status": "success",
+            "input_file": "003_S_6158_resampled.nii.gz",
+            "duration_sec": 5.94
+        },
+        {
+            "id": "003_S_6256",
+            "status": "success",
+            "input_file": "003_S_6256_resampled.nii.gz",
+            "duration_sec": 5.67
+        },
+        {
+            "id": "003_S_6258",
+            "status": "success",
+            "input_file": "003_S_6258_resampled.nii.gz",
+            "duration_sec": 5.57
+        },
+        {
+            "id": "003_S_6259",
+            "status": "success",
+            "input_file": "003_S_6259_resampled.nii.gz",
+            "duration_sec": 5.47
+        },
+        {
+            "id": "003_S_6260",
+            "status": "success",
+            "input_file": "003_S_6260_resampled.nii.gz",
+            "duration_sec": 5.51
+        },
+        {
+            "id": "003_S_6264",
+            "status": "success",
+            "input_file": "003_S_6264_resampled.nii.gz",
+            "duration_sec": 5.36
+        },
+        {
+            "id": "003_S_6268",
+            "status": "success",
+            "input_file": "003_S_6268_resampled.nii.gz",
+            "duration_sec": 5.42
+        },
+        {
+            "id": "003_S_6307",
+            "status": "success",
+            "input_file": "003_S_6307_resampled.nii.gz",
+            "duration_sec": 5.43
+        },
+        {
+            "id": "003_S_6432",
+            "status": "success",
+            "input_file": "003_S_6432_resampled.nii.gz",
+            "duration_sec": 5.47
+        },
+        {
+            "id": "003_S_6479",
+            "status": "success",
+            "input_file": "003_S_6479_resampled.nii.gz",
+            "duration_sec": 5.54
+        },
+        {
+            "id": "003_S_6606",
+            "status": "success",
+            "input_file": "003_S_6606_resampled.nii.gz",
+            "duration_sec": 5.35
+        },
+        {
+            "id": "003_S_6644",
+            "status": "success",
+            "input_file": "003_S_6644_resampled.nii.gz",
+            "duration_sec": 5.23
+        },
+        {
+            "id": "003_S_6833",
+            "status": "success",
+            "input_file": "003_S_6833_resampled.nii.gz",
+            "duration_sec": 5.21
+        },
+        {
+            "id": "003_S_6915",
+            "status": "success",
+            "input_file": "003_S_6915_resampled.nii.gz",
+            "duration_sec": 5.42
+        },
+        {
+            "id": "003_S_6924",
+            "status": "success",
+            "input_file": "003_S_6924_resampled.nii.gz",
+            "duration_sec": 5.41
+        },
+        {
+            "id": "003_S_6954",
+            "status": "success",
+            "input_file": "003_S_6954_resampled.nii.gz",
+            "duration_sec": 5.45
+        },
+        {
+            "id": "003_S_6996",
+            "status": "success",
+            "input_file": "003_S_6996_resampled.nii.gz",
+            "duration_sec": 5.49
+        },
+        {
+            "id": "003_S_7010",
+            "status": "success",
+            "input_file": "003_S_7010_resampled.nii.gz",
+            "duration_sec": 5.53
+        },
+        {
+            "id": "005_S_10205",
+            "status": "success",
+            "input_file": "005_S_10205_resampled.nii.gz",
+            "duration_sec": 4.88
+        },
+        {
+            "id": "005_S_10237",
+            "status": "success",
+            "input_file": "005_S_10237_resampled.nii.gz",
+            "duration_sec": 4.9
+        },
+        {
+            "id": "005_S_10240",
+            "status": "success",
+            "input_file": "005_S_10240_resampled.nii.gz",
+            "duration_sec": 4.82
+        },
+        {
+            "id": "005_S_10288",
+            "status": "success",
+            "input_file": "005_S_10288_resampled.nii.gz",
+            "duration_sec": 4.76
+        },
+        {
+            "id": "005_S_10300",
+            "status": "success",
+            "input_file": "005_S_10300_resampled.nii.gz",
+            "duration_sec": 4.75
+        },
+        {
+            "id": "005_S_10302",
+            "status": "success",
+            "input_file": "005_S_10302_resampled.nii.gz",
+            "duration_sec": 4.77
+        },
+        {
+            "id": "005_S_10421",
+            "status": "success",
+            "input_file": "005_S_10421_resampled.nii.gz",
+            "duration_sec": 4.7
+        },
+        {
+            "id": "005_S_10446",
+            "status": "success",
+            "input_file": "005_S_10446_resampled.nii.gz",
+            "duration_sec": 4.92
+        },
+        {
+            "id": "005_S_10646",
+            "status": "success",
+            "input_file": "005_S_10646_resampled.nii.gz",
+            "duration_sec": 4.87
+        },
+        {
+            "id": "005_S_10658",
+            "status": "success",
+            "input_file": "005_S_10658_resampled.nii.gz",
+            "duration_sec": 4.88
+        },
+        {
+            "id": "005_S_10805",
+            "status": "success",
+            "input_file": "005_S_10805_resampled.nii.gz",
+            "duration_sec": 4.89
+        },
+        {
+            "id": "005_S_4168",
+            "status": "success",
+            "input_file": "005_S_4168_resampled.nii.gz",
+            "duration_sec": 4.92
+        },
+        {
+            "id": "005_S_6084",
+            "status": "success",
+            "input_file": "005_S_6084_resampled.nii.gz",
+            "duration_sec": 5.01
+        },
+        {
+            "id": "005_S_6427",
+            "status": "success",
+            "input_file": "005_S_6427_resampled.nii.gz",
+            "duration_sec": 4.91
+        },
+        {
+            "id": "006_S_0498",
+            "status": "success",
+            "input_file": "006_S_0498_resampled.nii.gz",
+            "duration_sec": 7.51
+        },
+        {
+            "id": "006_S_0731",
+            "status": "success",
+            "input_file": "006_S_0731_resampled.nii.gz",
+            "duration_sec": 5.63
+        },
+        {
+            "id": "006_S_10504",
+            "status": "success",
+            "input_file": "006_S_10504_resampled.nii.gz",
+            "duration_sec": 4.75
+        },
+        {
+            "id": "006_S_4485",
+            "status": "success",
+            "input_file": "006_S_4485_resampled.nii.gz",
+            "duration_sec": 7.8
+        },
+        {
+            "id": "006_S_4713",
+            "status": "success",
+            "input_file": "006_S_4713_resampled.nii.gz",
+            "duration_sec": 5.22
+        },
+        {
+            "id": "006_S_6209",
+            "status": "success",
+            "input_file": "006_S_6209_resampled.nii.gz",
+            "duration_sec": 5.49
+        },
+        {
+            "id": "006_S_6234",
+            "status": "success",
+            "input_file": "006_S_6234_resampled.nii.gz",
+            "duration_sec": 7.71
+        },
+        {
+            "id": "006_S_6243",
+            "status": "success",
+            "input_file": "006_S_6243_resampled.nii.gz",
+            "duration_sec": 4.88
+        },
+        {
+            "id": "006_S_6252",
+            "status": "success",
+            "input_file": "006_S_6252_resampled.nii.gz",
+            "duration_sec": 7.54
+        },
+        {
+            "id": "006_S_6277",
+            "status": "success",
+            "input_file": "006_S_6277_resampled.nii.gz",
+            "duration_sec": 7.6
+        },
+        {
+            "id": "006_S_6291",
+            "status": "success",
+            "input_file": "006_S_6291_resampled.nii.gz",
+            "duration_sec": 7.66
+        },
+        {
+            "id": "006_S_6375",
+            "status": "success",
+            "input_file": "006_S_6375_resampled.nii.gz",
+            "duration_sec": 5.37
+        },
+        {
+            "id": "006_S_6441",
+            "status": "success",
+            "input_file": "006_S_6441_resampled.nii.gz",
+            "duration_sec": 5.62
+        },
+        {
+            "id": "006_S_6500",
+            "status": "success",
+            "input_file": "006_S_6500_resampled.nii.gz",
+            "duration_sec": 5.52
+        },
+        {
+            "id": "006_S_6610",
+            "status": "success",
+            "input_file": "006_S_6610_resampled.nii.gz",
+            "duration_sec": 5.5
+        },
+        {
+            "id": "006_S_6651",
+            "status": "success",
+            "input_file": "006_S_6651_resampled.nii.gz",
+            "duration_sec": 5.39
+        },
+        {
+            "id": "006_S_6657",
+            "status": "success",
+            "input_file": "006_S_6657_resampled.nii.gz",
+            "duration_sec": 5.59
+        },
+        {
+            "id": "006_S_6672",
+            "status": "success",
+            "input_file": "006_S_6672_resampled.nii.gz",
+            "duration_sec": 5.19
+        },
+        {
+            "id": "006_S_6674",
+            "status": "success",
+            "input_file": "006_S_6674_resampled.nii.gz",
+            "duration_sec": 4.92
+        },
+        {
+            "id": "006_S_6681",
+            "status": "success",
+            "input_file": "006_S_6681_resampled.nii.gz",
+            "duration_sec": 5.43
+        },
+        {
+            "id": "006_S_6682",
+            "status": "success",
+            "input_file": "006_S_6682_resampled.nii.gz",
+            "duration_sec": 5.63
+        },
+        {
+            "id": "006_S_6689",
+            "status": "success",
+            "input_file": "006_S_6689_resampled.nii.gz",
+            "duration_sec": 5.46
+        },
+        {
+            "id": "006_S_6696",
+            "status": "success",
+            "input_file": "006_S_6696_resampled.nii.gz",
+            "duration_sec": 5.59
+        },
+        {
+            "id": "006_S_6727",
+            "status": "success",
+            "input_file": "006_S_6727_resampled.nii.gz",
+            "duration_sec": 5.56
+        },
+        {
+            "id": "006_S_6770",
+            "status": "success",
+            "input_file": "006_S_6770_resampled.nii.gz",
+            "duration_sec": 5.6
+        },
+        {
+            "id": "007_S_0101",
+            "status": "success",
+            "input_file": "007_S_0101_resampled.nii.gz",
+            "duration_sec": 5.31
+        },
+        {
+            "id": "007_S_0128",
+            "status": "success",
+            "input_file": "007_S_0128_resampled.nii.gz",
+            "duration_sec": 5.45
+        },
+        {
+            "id": "007_S_0293",
+            "status": "success",
+            "input_file": "007_S_0293_resampled.nii.gz",
+            "duration_sec": 5.38
+        },
+        {
+            "id": "007_S_0316",
+            "status": "success",
+            "input_file": "007_S_0316_resampled.nii.gz",
+            "duration_sec": 5.45
+        },
+        {
+            "id": "007_S_0344",
+            "status": "success",
+            "input_file": "007_S_0344_resampled.nii.gz",
+            "duration_sec": 5.36
+        },
+        {
+            "id": "007_S_0414",
+            "status": "success",
+            "input_file": "007_S_0414_resampled.nii.gz",
+            "duration_sec": 5.33
+        },
+        {
+            "id": "007_S_0698",
+            "status": "success",
+            "input_file": "007_S_0698_resampled.nii.gz",
+            "duration_sec": 5.58
+        },
+        {
+            "id": "007_S_10075",
+            "status": "success",
+            "input_file": "007_S_10075_resampled.nii.gz",
+            "duration_sec": 4.86
+        },
+        {
+            "id": "007_S_10258",
+            "status": "success",
+            "input_file": "007_S_10258_resampled.nii.gz",
+            "duration_sec": 5.58
+        },
+        {
+            "id": "007_S_10467",
+            "status": "success",
+            "input_file": "007_S_10467_resampled.nii.gz",
+            "duration_sec": 5.52
+        },
+        {
+            "id": "007_S_1206",
+            "status": "success",
+            "input_file": "007_S_1206_resampled.nii.gz",
+            "duration_sec": 4.97
+        },
+        {
+            "id": "007_S_1339",
+            "status": "success",
+            "input_file": "007_S_1339_resampled.nii.gz",
+            "duration_sec": 4.86
+        },
+        {
+            "id": "007_S_2394",
+            "status": "success",
+            "input_file": "007_S_2394_resampled.nii.gz",
+            "duration_sec": 4.59
+        },
+        {
+            "id": "007_S_4272",
+            "status": "success",
+            "input_file": "007_S_4272_resampled.nii.gz",
+            "duration_sec": 4.93
+        },
+        {
+            "id": "007_S_4387",
+            "status": "success",
+            "input_file": "007_S_4387_resampled.nii.gz",
+            "duration_sec": 5.0
+        },
+        {
+            "id": "007_S_4467",
+            "status": "success",
+            "input_file": "007_S_4467_resampled.nii.gz",
+            "duration_sec": 4.74
+        },
+        {
+            "id": "007_S_4488",
+            "status": "success",
+            "input_file": "007_S_4488_resampled.nii.gz",
+            "duration_sec": 4.85
+        },
+        {
+            "id": "007_S_4516",
+            "status": "success",
+            "input_file": "007_S_4516_resampled.nii.gz",
+            "duration_sec": 4.68
+        },
+        {
+            "id": "007_S_4568",
+            "status": "success",
+            "input_file": "007_S_4568_resampled.nii.gz",
+            "duration_sec": 4.64
+        },
+        {
+            "id": "007_S_4620",
+            "status": "success",
+            "input_file": "007_S_4620_resampled.nii.gz",
+            "duration_sec": 4.89
+        },
+        {
+            "id": "007_S_4637",
+            "status": "success",
+            "input_file": "007_S_4637_resampled.nii.gz",
+            "duration_sec": 4.73
+        },
+        {
+            "id": "007_S_5265",
+            "status": "success",
+            "input_file": "007_S_5265_resampled.nii.gz",
+            "duration_sec": 4.97
+        },
+        {
+            "id": "007_S_6120",
+            "status": "success",
+            "input_file": "007_S_6120_resampled.nii.gz",
+            "duration_sec": 4.81
+        },
+        {
+            "id": "007_S_6255",
+            "status": "success",
+            "input_file": "007_S_6255_resampled.nii.gz",
+            "duration_sec": 4.83
+        },
+        {
+            "id": "007_S_6310",
+            "status": "success",
+            "input_file": "007_S_6310_resampled.nii.gz",
+            "duration_sec": 4.95
+        },
+        {
+            "id": "007_S_6323",
+            "status": "success",
+            "input_file": "007_S_6323_resampled.nii.gz",
+            "duration_sec": 4.97
+        },
+        {
+            "id": "007_S_6341",
+            "status": "success",
+            "input_file": "007_S_6341_resampled.nii.gz",
+            "duration_sec": 4.83
+        },
+        {
+            "id": "007_S_6421",
+            "status": "success",
+            "input_file": "007_S_6421_resampled.nii.gz",
+            "duration_sec": 4.73
+        },
+        {
+            "id": "007_S_6455",
+            "status": "success",
+            "input_file": "007_S_6455_resampled.nii.gz",
+            "duration_sec": 5.02
+        },
+        {
+            "id": "007_S_6515",
+            "status": "success",
+            "input_file": "007_S_6515_resampled.nii.gz",
+            "duration_sec": 4.77
+        },
+        {
+            "id": "007_S_6521",
+            "status": "success",
+            "input_file": "007_S_6521_resampled.nii.gz",
+            "duration_sec": 4.75
+        },
+        {
+            "id": "009_S_0751",
+            "status": "success",
+            "input_file": "009_S_0751_resampled.nii.gz",
+            "duration_sec": 4.49
+        },
+        {
+            "id": "009_S_0842",
+            "status": "success",
+            "input_file": "009_S_0842_resampled.nii.gz",
+            "duration_sec": 4.63
+        },
+        {
+            "id": "009_S_10280",
+            "status": "success",
+            "input_file": "009_S_10280_resampled.nii.gz",
+            "duration_sec": 4.9
+        },
+        {
+            "id": "009_S_1030",
+            "status": "success",
+            "input_file": "009_S_1030_resampled.nii.gz",
+            "duration_sec": 4.58
+        },
+        {
+            "id": "009_S_2208",
+            "status": "success",
+            "input_file": "009_S_2208_resampled.nii.gz",
+            "duration_sec": 4.57
+        },
+        {
+            "id": "009_S_4388",
+            "status": "success",
+            "input_file": "009_S_4388_resampled.nii.gz",
+            "duration_sec": 4.61
+        },
+        {
+            "id": "009_S_4543",
+            "status": "success",
+            "input_file": "009_S_4543_resampled.nii.gz",
+            "duration_sec": 4.62
+        },
+        {
+            "id": "009_S_4612",
+            "status": "success",
+            "input_file": "009_S_4612_resampled.nii.gz",
+            "duration_sec": 4.45
+        },
+        {
+            "id": "009_S_5176",
+            "status": "success",
+            "input_file": "009_S_5176_resampled.nii.gz",
+            "duration_sec": 4.68
+        },
+        {
+            "id": "009_S_6163",
+            "status": "success",
+            "input_file": "009_S_6163_resampled.nii.gz",
+            "duration_sec": 4.53
+        },
+        {
+            "id": "009_S_6212",
+            "status": "success",
+            "input_file": "009_S_6212_resampled.nii.gz",
+            "duration_sec": 4.45
+        },
+        {
+            "id": "009_S_6402",
+            "status": "success",
+            "input_file": "009_S_6402_resampled.nii.gz",
+            "duration_sec": 4.5
+        },
+        {
+            "id": "010_S_0419",
+            "status": "success",
+            "input_file": "010_S_0419_resampled.nii.gz",
+            "duration_sec": 4.33
+        },
+        {
+            "id": "010_S_0420",
+            "status": "success",
+            "input_file": "010_S_0420_resampled.nii.gz",
+            "duration_sec": 7.16
+        },
+        {
+            "id": "010_S_10824",
+            "status": "success",
+            "input_file": "010_S_10824_resampled.nii.gz",
+            "duration_sec": 4.17
+        },
+        {
+            "id": "010_S_10825",
+            "status": "success",
+            "input_file": "010_S_10825_resampled.nii.gz",
+            "duration_sec": 4.35
+        },
+        {
+            "id": "010_S_10839",
+            "status": "success",
+            "input_file": "010_S_10839_resampled.nii.gz",
+            "duration_sec": 4.35
+        },
+        {
+            "id": "010_S_10857",
+            "status": "success",
+            "input_file": "010_S_10857_resampled.nii.gz",
+            "duration_sec": 7.69
+        },
+        {
+            "id": "010_S_10859",
+            "status": "success",
+            "input_file": "010_S_10859_resampled.nii.gz",
+            "duration_sec": 4.33
+        },
+        {
+            "id": "010_S_10866",
+            "status": "success",
+            "input_file": "010_S_10866_resampled.nii.gz",
+            "duration_sec": 4.38
+        },
+        {
+            "id": "010_S_10867",
+            "status": "success",
+            "input_file": "010_S_10867_resampled.nii.gz",
+            "duration_sec": 4.19
+        },
+        {
+            "id": "010_S_10868",
+            "status": "success",
+            "input_file": "010_S_10868_resampled.nii.gz",
+            "duration_sec": 4.26
+        },
+        {
+            "id": "010_S_10869",
+            "status": "success",
+            "input_file": "010_S_10869_resampled.nii.gz",
+            "duration_sec": 4.29
+        },
+        {
+            "id": "010_S_4345",
+            "status": "success",
+            "input_file": "010_S_4345_resampled.nii.gz",
+            "duration_sec": 4.43
+        },
+        {
+            "id": "010_S_6748",
+            "status": "success",
+            "input_file": "010_S_6748_resampled.nii.gz",
+            "duration_sec": 4.2
+        },
+        {
+            "id": "011_S_0021",
+            "status": "success",
+            "input_file": "011_S_0021_resampled.nii.gz",
+            "duration_sec": 4.33
+        },
+        {
+            "id": "011_S_10041",
+            "status": "success",
+            "input_file": "011_S_10041_resampled.nii.gz",
+            "duration_sec": 4.32
+        },
+        {
+            "id": "011_S_10257",
+            "status": "success",
+            "input_file": "011_S_10257_resampled.nii.gz",
+            "duration_sec": 4.13
+        },
+        {
+            "id": "011_S_10261",
+            "status": "success",
+            "input_file": "011_S_10261_resampled.nii.gz",
+            "duration_sec": 4.18
+        },
+        {
+            "id": "011_S_10296",
+            "status": "success",
+            "input_file": "011_S_10296_resampled.nii.gz",
+            "duration_sec": 4.71
+        },
+        {
+            "id": "011_S_10359",
+            "status": "success",
+            "input_file": "011_S_10359_resampled.nii.gz",
+            "duration_sec": 6.81
+        },
+        {
+            "id": "011_S_10371",
+            "status": "success",
+            "input_file": "011_S_10371_resampled.nii.gz",
+            "duration_sec": 5.11
+        },
+        {
+            "id": "011_S_10384",
+            "status": "success",
+            "input_file": "011_S_10384_resampled.nii.gz",
+            "duration_sec": 7.14
+        },
+        {
+            "id": "011_S_10483",
+            "status": "success",
+            "input_file": "011_S_10483_resampled.nii.gz",
+            "duration_sec": 5.0
+        },
+        {
+            "id": "011_S_4105",
+            "status": "success",
+            "input_file": "011_S_4105_resampled.nii.gz",
+            "duration_sec": 4.91
+        },
+        {
+            "id": "011_S_4278",
+            "status": "success",
+            "input_file": "011_S_4278_resampled.nii.gz",
+            "duration_sec": 5.11
+        },
+        {
+            "id": "014_S_6437",
+            "status": "success",
+            "input_file": "014_S_6437_resampled.nii.gz",
+            "duration_sec": 5.08
+        },
+        {
+            "id": "014_S_6502",
+            "status": "success",
+            "input_file": "014_S_6502_resampled.nii.gz",
+            "duration_sec": 4.56
+        },
+        {
+            "id": "014_S_6522",
+            "status": "success",
+            "input_file": "014_S_6522_resampled.nii.gz",
+            "duration_sec": 4.52
+        },
+        {
+            "id": "014_S_6765",
+            "status": "success",
+            "input_file": "014_S_6765_resampled.nii.gz",
+            "duration_sec": 4.64
+        },
+        {
+            "id": "014_S_6920",
+            "status": "success",
+            "input_file": "014_S_6920_resampled.nii.gz",
+            "duration_sec": 5.19
+        },
+        {
+            "id": "027_S_6317",
+            "status": "success",
+            "input_file": "027_S_6317_resampled.nii.gz",
+            "duration_sec": 4.41
+        },
+        {
+            "id": "027_S_6327",
+            "status": "success",
+            "input_file": "027_S_6327_resampled.nii.gz",
+            "duration_sec": 4.63
+        },
+        {
+            "id": "027_S_6370",
+            "status": "success",
+            "input_file": "027_S_6370_resampled.nii.gz",
+            "duration_sec": 4.4
+        },
+        {
+            "id": "027_S_6463",
+            "status": "success",
+            "input_file": "027_S_6463_resampled.nii.gz",
+            "duration_sec": 4.42
+        },
+        {
+            "id": "027_S_6516",
+            "status": "success",
+            "input_file": "027_S_6516_resampled.nii.gz",
+            "duration_sec": 4.42
+        },
+        {
+            "id": "027_S_6577",
+            "status": "success",
+            "input_file": "027_S_6577_resampled.nii.gz",
+            "duration_sec": 4.43
+        },
+        {
+            "id": "099_S_6476",
+            "status": "success",
+            "input_file": "099_S_6476_resampled.nii.gz",
+            "duration_sec": 4.81
+        },
+        {
+            "id": "099_S_6632",
+            "status": "success",
+            "input_file": "099_S_6632_resampled.nii.gz",
+            "duration_sec": 4.71
+        },
+        {
+            "id": "099_S_6691",
+            "status": "success",
+            "input_file": "099_S_6691_resampled.nii.gz",
+            "duration_sec": 4.85
+        },
+        {
+            "id": "100_S_0069",
+            "status": "success",
+            "input_file": "100_S_0069_resampled.nii.gz",
+            "duration_sec": 4.92
+        },
+        {
+            "id": "100_S_10028",
+            "status": "success",
+            "input_file": "100_S_10028_resampled.nii.gz",
+            "duration_sec": 4.86
+        },
+        {
+            "id": "100_S_10029",
+            "status": "success",
+            "input_file": "100_S_10029_resampled.nii.gz",
+            "duration_sec": 4.99
+        },
+        {
+            "id": "100_S_10034",
+            "status": "success",
+            "input_file": "100_S_10034_resampled.nii.gz",
+            "duration_sec": 4.99
+        },
+        {
+            "id": "100_S_10036",
+            "status": "success",
+            "input_file": "100_S_10036_resampled.nii.gz",
+            "duration_sec": 5.03
+        },
+        {
+            "id": "100_S_10091",
+            "status": "success",
+            "input_file": "100_S_10091_resampled.nii.gz",
+            "duration_sec": 4.89
+        },
+        {
+            "id": "100_S_10108",
+            "status": "success",
+            "input_file": "100_S_10108_resampled.nii.gz",
+            "duration_sec": 4.84
+        },
+        {
+            "id": "100_S_10109",
+            "status": "success",
+            "input_file": "100_S_10109_resampled.nii.gz",
+            "duration_sec": 4.83
+        },
+        {
+            "id": "100_S_10232",
+            "status": "success",
+            "input_file": "100_S_10232_resampled.nii.gz",
+            "duration_sec": 4.83
+        },
+        {
+            "id": "100_S_10319",
+            "status": "success",
+            "input_file": "100_S_10319_resampled.nii.gz",
+            "duration_sec": 4.93
+        },
+        {
+            "id": "100_S_10356",
+            "status": "success",
+            "input_file": "100_S_10356_resampled.nii.gz",
+            "duration_sec": 4.97
+        },
+        {
+            "id": "100_S_4469",
+            "status": "success",
+            "input_file": "100_S_4469_resampled.nii.gz",
+            "duration_sec": 4.51
+        },
+        {
+            "id": "100_S_4556",
+            "status": "success",
+            "input_file": "100_S_4556_resampled.nii.gz",
+            "duration_sec": 4.58
+        },
+        {
+            "id": "941_S_10169",
+            "status": "success",
+            "input_file": "941_S_10169_resampled.nii.gz",
+            "duration_sec": 5.0
+        },
+        {
+            "id": "941_S_10198",
+            "status": "success",
+            "input_file": "941_S_10198_resampled.nii.gz",
+            "duration_sec": 4.27
+        },
+        {
+            "id": "941_S_10212",
+            "status": "success",
+            "input_file": "941_S_10212_resampled.nii.gz",
+            "duration_sec": 4.5
+        },
+        {
+            "id": "941_S_10279",
+            "status": "success",
+            "input_file": "941_S_10279_resampled.nii.gz",
+            "duration_sec": 4.32
+        },
+        {
+            "id": "941_S_4036",
+            "status": "success",
+            "input_file": "941_S_4036_resampled.nii.gz",
+            "duration_sec": 4.59
+        },
+        {
+            "id": "941_S_4100",
+            "status": "success",
+            "input_file": "941_S_4100_resampled.nii.gz",
+            "duration_sec": 4.72
+        },
+        {
+            "id": "941_S_4187",
+            "status": "success",
+            "input_file": "941_S_4187_resampled.nii.gz",
+            "duration_sec": 4.74
+        },
+        {
+            "id": "941_S_4292",
+            "status": "success",
+            "input_file": "941_S_4292_resampled.nii.gz",
+            "duration_sec": 4.6
+        },
+        {
+            "id": "941_S_4365",
+            "status": "success",
+            "input_file": "941_S_4365_resampled.nii.gz",
+            "duration_sec": 4.67
+        },
+        {
+            "id": "941_S_4376",
+            "status": "success",
+            "input_file": "941_S_4376_resampled.nii.gz",
+            "duration_sec": 4.57
+        },
+        {
+            "id": "941_S_5124",
+            "status": "success",
+            "input_file": "941_S_5124_resampled.nii.gz",
+            "duration_sec": 4.7
+        },
+        {
+            "id": "941_S_5193",
+            "status": "success",
+            "input_file": "941_S_5193_resampled.nii.gz",
+            "duration_sec": 4.78
+        },
+        {
+            "id": "941_S_6044",
+            "status": "success",
+            "input_file": "941_S_6044_resampled.nii.gz",
+            "duration_sec": 4.61
+        },
+        {
+            "id": "941_S_6052",
+            "status": "success",
+            "input_file": "941_S_6052_resampled.nii.gz",
+            "duration_sec": 4.61
+        },
+        {
+            "id": "941_S_6054",
+            "status": "success",
+            "input_file": "941_S_6054_resampled.nii.gz",
+            "duration_sec": 4.57
+        },
+        {
+            "id": "941_S_6058",
+            "status": "success",
+            "input_file": "941_S_6058_resampled.nii.gz",
+            "duration_sec": 4.71
+        },
+        {
+            "id": "941_S_6068",
+            "status": "success",
+            "input_file": "941_S_6068_resampled.nii.gz",
+            "duration_sec": 4.65
+        },
+        {
+            "id": "941_S_6080",
+            "status": "success",
+            "input_file": "941_S_6080_resampled.nii.gz",
+            "duration_sec": 4.62
+        },
+        {
+            "id": "941_S_6094",
+            "status": "success",
+            "input_file": "941_S_6094_resampled.nii.gz",
+            "duration_sec": 4.5
+        },
+        {
+            "id": "941_S_6254",
+            "status": "success",
+            "input_file": "941_S_6254_resampled.nii.gz",
+            "duration_sec": 4.69
+        },
+        {
+            "id": "941_S_6333",
+            "status": "success",
+            "input_file": "941_S_6333_resampled.nii.gz",
+            "duration_sec": 4.62
+        },
+        {
+            "id": "941_S_6345",
+            "status": "success",
+            "input_file": "941_S_6345_resampled.nii.gz",
+            "duration_sec": 4.71
+        },
+        {
+            "id": "941_S_6384",
+            "status": "success",
+            "input_file": "941_S_6384_resampled.nii.gz",
+            "duration_sec": 4.7
+        },
+        {
+            "id": "941_S_6422",
+            "status": "success",
+            "input_file": "941_S_6422_resampled.nii.gz",
+            "duration_sec": 4.61
+        },
+        {
+            "id": "941_S_6454",
+            "status": "success",
+            "input_file": "941_S_6454_resampled.nii.gz",
+            "duration_sec": 4.59
+        },
+        {
+            "id": "941_S_6471",
+            "status": "success",
+            "input_file": "941_S_6471_resampled.nii.gz",
+            "duration_sec": 4.68
+        },
+        {
+            "id": "941_S_6499",
+            "status": "success",
+            "input_file": "941_S_6499_resampled.nii.gz",
+            "duration_sec": 4.7
+        },
+        {
+            "id": "941_S_6514",
+            "status": "success",
+            "input_file": "941_S_6514_resampled.nii.gz",
+            "duration_sec": 5.23
+        },
+        {
+            "id": "941_S_6546",
+            "status": "success",
+            "input_file": "941_S_6546_resampled.nii.gz",
+            "duration_sec": 5.59
+        },
+        {
+            "id": "941_S_6570",
+            "status": "success",
+            "input_file": "941_S_6570_resampled.nii.gz",
+            "duration_sec": 5.52
+        },
+        {
+            "id": "941_S_6574",
+            "status": "success",
+            "input_file": "941_S_6574_resampled.nii.gz",
+            "duration_sec": 4.62
+        },
+        {
+            "id": "941_S_6575",
+            "status": "success",
+            "input_file": "941_S_6575_resampled.nii.gz",
+            "duration_sec": 4.53
+        },
+        {
+            "id": "941_S_6580",
+            "status": "success",
+            "input_file": "941_S_6580_resampled.nii.gz",
+            "duration_sec": 4.49
+        },
+        {
+            "id": "941_S_6581",
+            "status": "success",
+            "input_file": "941_S_6581_resampled.nii.gz",
+            "duration_sec": 4.54
+        },
+        {
+            "id": "941_S_6803",
+            "status": "success",
+            "input_file": "941_S_6803_resampled.nii.gz",
+            "duration_sec": 4.69
+        },
+        {
+            "id": "941_S_6854",
+            "status": "success",
+            "input_file": "941_S_6854_resampled.nii.gz",
+            "duration_sec": 4.65
+        },
+        {
+            "id": "941_S_6962",
+            "status": "success",
+            "input_file": "941_S_6962_resampled.nii.gz",
+            "duration_sec": 4.53
+        },
+        {
+            "id": "941_S_6998",
+            "status": "success",
+            "input_file": "941_S_6998_resampled.nii.gz",
+            "duration_sec": 4.66
+        },
+        {
+            "id": "941_S_7041",
+            "status": "success",
+            "input_file": "941_S_7041_resampled.nii.gz",
+            "duration_sec": 5.04
+        },
+        {
+            "id": "941_S_7046",
+            "status": "success",
+            "input_file": "941_S_7046_resampled.nii.gz",
+            "duration_sec": 4.83
+        },
+        {
+            "id": "941_S_7051",
+            "status": "success",
+            "input_file": "941_S_7051_resampled.nii.gz",
+            "duration_sec": 4.9
+        },
+        {
+            "id": "941_S_7074",
+            "status": "success",
+            "input_file": "941_S_7074_resampled.nii.gz",
+            "duration_sec": 4.86
+        },
+        {
+            "id": "941_S_7085",
+            "status": "success",
+            "input_file": "941_S_7085_resampled.nii.gz",
+            "duration_sec": 5.01
+        }
+    ]
+}

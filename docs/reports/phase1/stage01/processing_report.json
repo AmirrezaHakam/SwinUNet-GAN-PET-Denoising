@@ -1,0 +1,1805 @@
+{
+  "summary": {
+    "total_subjects": 256,
+    "successful": 256,
+    "failed": 0,
+    "success_rate": "100.0%",
+    "total_output_size_mb": 7619.18,
+    "total_output_size_gb": 7.44
+  },
+  "details": [
+    {
+      "subject_id": "002_S_0413",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 18.92,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_0685",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 4.11,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_0729",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 4.13,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_1155",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 15.49,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_1261",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 2.72,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_1268",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 4.68,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_1280",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 19.16,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_2010",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 4.39,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_2043",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 4.25,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_2073",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 4.39,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_4171",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 4.59,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_4213",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 15.16,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_4225",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 2.95,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_4229",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 3.11,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_4237",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 4.53,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_4262",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 4.09,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_4270",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 4.28,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_4447",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 4.19,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_4473",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 4.64,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_4521",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 4.85,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_4654",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 2.79,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_4746",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 4.6,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_4799",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 2.98,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_5178",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 16.01,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_5230",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 2.82,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_6007",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 23.67,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_6009",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 2.73,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_6030",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 2.5,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_6053",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 17.2,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_6103",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 17.46,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_6404",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 16.56,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_6456",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 2.94,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_6652",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 2.72,
+      "location": "."
+    },
+    {
+      "subject_id": "002_S_6695",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 2.95,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_0907",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 86.65,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_0908",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 52.44,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_0981",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 79.59,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_10042",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 38.32,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_10073",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 41.79,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_10082",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 34.6,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_10426",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 44.71,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_1057",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 82.59,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_10593",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 39.55,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_10622",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 39.27,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_1074",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 60.54,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_1122",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 46.23,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_2374",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 44.06,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_4081",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 88.42,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_4119",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 47.5,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_4136",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 86.09,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_4288",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 50.29,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_4350",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 45.52,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_4354",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 56.09,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_4441",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 45.31,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_4555",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 73.71,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_4644",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 36.88,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_4872",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 45.04,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_4900",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 45.11,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_5130",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 31.76,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_5154",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 40.0,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6014",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 43.86,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6067",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 39.8,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6158",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 50.41,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6256",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 43.72,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6258",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 43.08,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6259",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 44.69,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6260",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 49.29,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6264",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 39.75,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6268",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 43.87,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6307",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 45.92,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6432",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 45.58,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6479",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 39.5,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6606",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 42.53,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6644",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 45.85,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6833",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 43.56,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6915",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 39.32,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6924",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 44.88,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6954",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 58.24,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_6996",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 43.57,
+      "location": "."
+    },
+    {
+      "subject_id": "003_S_7010",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 24.09,
+      "location": "."
+    },
+    {
+      "subject_id": "005_S_10205",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 20.87,
+      "location": "."
+    },
+    {
+      "subject_id": "005_S_10237",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 13.28,
+      "location": "."
+    },
+    {
+      "subject_id": "005_S_10240",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 14.37,
+      "location": "."
+    },
+    {
+      "subject_id": "005_S_10288",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 19.98,
+      "location": "."
+    },
+    {
+      "subject_id": "005_S_10300",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 14.94,
+      "location": "."
+    },
+    {
+      "subject_id": "005_S_10302",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 15.92,
+      "location": "."
+    },
+    {
+      "subject_id": "005_S_10421",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 15.63,
+      "location": "."
+    },
+    {
+      "subject_id": "005_S_10446",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 13.35,
+      "location": "."
+    },
+    {
+      "subject_id": "005_S_10646",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 15.28,
+      "location": "."
+    },
+    {
+      "subject_id": "005_S_10658",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 13.05,
+      "location": "."
+    },
+    {
+      "subject_id": "005_S_10805",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 14.23,
+      "location": "."
+    },
+    {
+      "subject_id": "005_S_4168",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 21.66,
+      "location": "."
+    },
+    {
+      "subject_id": "005_S_6084",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 8.5,
+      "location": "."
+    },
+    {
+      "subject_id": "005_S_6427",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.67,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_0498",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 43.28,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_0731",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 41.08,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_10504",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 112.04,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_4485",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 42.62,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_4713",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 38.36,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6209",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 40.67,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6234",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 37.11,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6243",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 30.78,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6252",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 41.6,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6277",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 38.28,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6291",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 39.68,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6375",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 21.82,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6441",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 40.46,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6500",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 41.08,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6610",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 44.91,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6651",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 38.4,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6657",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 39.23,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6672",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 36.25,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6674",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 51.43,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6681",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 39.1,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6682",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 41.75,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6689",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 39.97,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6696",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 37.57,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6727",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 41.15,
+      "location": "."
+    },
+    {
+      "subject_id": "006_S_6770",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 49.26,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_0101",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 17.34,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_0128",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 16.32,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_0293",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 17.3,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_0316",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 16.72,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_0344",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 17.12,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_0414",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 15.63,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_0698",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 16.96,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_10075",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 174.06,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_10258",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 23.65,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_10467",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 22.23,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_1206",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 12.75,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_1339",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 16.95,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_2394",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 25.6,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_4272",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 35.46,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_4387",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 34.33,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_4467",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 11.46,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_4488",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 34.59,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_4516",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 12.09,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_4568",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 11.76,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_4620",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 38.49,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_4637",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 34.94,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_5265",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 35.95,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_6120",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 34.17,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_6255",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 33.07,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_6310",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 33.43,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_6323",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 24.77,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_6341",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 34.86,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_6421",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 36.11,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_6455",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 34.93,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_6515",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 36.11,
+      "location": "."
+    },
+    {
+      "subject_id": "007_S_6521",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 35.19,
+      "location": "."
+    },
+    {
+      "subject_id": "009_S_0751",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 6.73,
+      "location": "."
+    },
+    {
+      "subject_id": "009_S_0842",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 9.91,
+      "location": "."
+    },
+    {
+      "subject_id": "009_S_10280",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 52.67,
+      "location": "."
+    },
+    {
+      "subject_id": "009_S_1030",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 10.58,
+      "location": "."
+    },
+    {
+      "subject_id": "009_S_2208",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 9.87,
+      "location": "."
+    },
+    {
+      "subject_id": "009_S_4388",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 10.04,
+      "location": "."
+    },
+    {
+      "subject_id": "009_S_4543",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 9.48,
+      "location": "."
+    },
+    {
+      "subject_id": "009_S_4612",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.36,
+      "location": "."
+    },
+    {
+      "subject_id": "009_S_5176",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 10.51,
+      "location": "."
+    },
+    {
+      "subject_id": "009_S_6163",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 12.57,
+      "location": "."
+    },
+    {
+      "subject_id": "009_S_6212",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.33,
+      "location": "."
+    },
+    {
+      "subject_id": "009_S_6402",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.7,
+      "location": "."
+    },
+    {
+      "subject_id": "010_S_0419",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 40.19,
+      "location": "."
+    },
+    {
+      "subject_id": "010_S_0420",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 32.17,
+      "location": "."
+    },
+    {
+      "subject_id": "010_S_10824",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 30.22,
+      "location": "."
+    },
+    {
+      "subject_id": "010_S_10825",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 23.49,
+      "location": "."
+    },
+    {
+      "subject_id": "010_S_10839",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 29.35,
+      "location": "."
+    },
+    {
+      "subject_id": "010_S_10857",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 27.89,
+      "location": "."
+    },
+    {
+      "subject_id": "010_S_10859",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 31.07,
+      "location": "."
+    },
+    {
+      "subject_id": "010_S_10866",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 27.0,
+      "location": "."
+    },
+    {
+      "subject_id": "010_S_10867",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 29.24,
+      "location": "."
+    },
+    {
+      "subject_id": "010_S_10868",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 29.38,
+      "location": "."
+    },
+    {
+      "subject_id": "010_S_10869",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 25.86,
+      "location": "."
+    },
+    {
+      "subject_id": "010_S_4345",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 42.15,
+      "location": "."
+    },
+    {
+      "subject_id": "010_S_6748",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 25.34,
+      "location": "."
+    },
+    {
+      "subject_id": "011_S_0021",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 95.84,
+      "location": "."
+    },
+    {
+      "subject_id": "011_S_10041",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 105.63,
+      "location": "."
+    },
+    {
+      "subject_id": "011_S_10257",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 109.59,
+      "location": "."
+    },
+    {
+      "subject_id": "011_S_10261",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 89.97,
+      "location": "."
+    },
+    {
+      "subject_id": "011_S_10296",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 142.65,
+      "location": "."
+    },
+    {
+      "subject_id": "011_S_10359",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 114.53,
+      "location": "."
+    },
+    {
+      "subject_id": "011_S_10371",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 131.09,
+      "location": "."
+    },
+    {
+      "subject_id": "011_S_10384",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 102.43,
+      "location": "."
+    },
+    {
+      "subject_id": "011_S_10483",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 105.89,
+      "location": "."
+    },
+    {
+      "subject_id": "011_S_4105",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 100.09,
+      "location": "."
+    },
+    {
+      "subject_id": "011_S_4278",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 29.59,
+      "location": "."
+    },
+    {
+      "subject_id": "014_S_6437",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 71.27,
+      "location": "."
+    },
+    {
+      "subject_id": "014_S_6502",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 4.25,
+      "location": "."
+    },
+    {
+      "subject_id": "014_S_6522",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 4.3,
+      "location": "."
+    },
+    {
+      "subject_id": "014_S_6765",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 5.69,
+      "location": "."
+    },
+    {
+      "subject_id": "014_S_6920",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 87.46,
+      "location": "."
+    },
+    {
+      "subject_id": "027_S_6317",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 15.8,
+      "location": "."
+    },
+    {
+      "subject_id": "027_S_6327",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 23.09,
+      "location": "."
+    },
+    {
+      "subject_id": "027_S_6370",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 16.38,
+      "location": "."
+    },
+    {
+      "subject_id": "027_S_6463",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 15.93,
+      "location": "."
+    },
+    {
+      "subject_id": "027_S_6516",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 15.78,
+      "location": "."
+    },
+    {
+      "subject_id": "027_S_6577",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 14.91,
+      "location": "."
+    },
+    {
+      "subject_id": "099_S_6476",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 16.86,
+      "location": "."
+    },
+    {
+      "subject_id": "099_S_6632",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 15.04,
+      "location": "."
+    },
+    {
+      "subject_id": "099_S_6691",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 15.83,
+      "location": "."
+    },
+    {
+      "subject_id": "100_S_0069",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 18.26,
+      "location": "."
+    },
+    {
+      "subject_id": "100_S_10028",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 12.59,
+      "location": "."
+    },
+    {
+      "subject_id": "100_S_10029",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 10.76,
+      "location": "."
+    },
+    {
+      "subject_id": "100_S_10034",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 12.56,
+      "location": "."
+    },
+    {
+      "subject_id": "100_S_10036",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 9.68,
+      "location": "."
+    },
+    {
+      "subject_id": "100_S_10091",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 12.2,
+      "location": "."
+    },
+    {
+      "subject_id": "100_S_10108",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 9.69,
+      "location": "."
+    },
+    {
+      "subject_id": "100_S_10109",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 10.58,
+      "location": "."
+    },
+    {
+      "subject_id": "100_S_10232",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 11.72,
+      "location": "."
+    },
+    {
+      "subject_id": "100_S_10319",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 11.88,
+      "location": "."
+    },
+    {
+      "subject_id": "100_S_10356",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 10.22,
+      "location": "."
+    },
+    {
+      "subject_id": "100_S_4469",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 15.61,
+      "location": "."
+    },
+    {
+      "subject_id": "100_S_4556",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 15.6,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_10169",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 40.55,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_10198",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 26.04,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_10212",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 25.41,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_10279",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 36.64,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_4036",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 8.07,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_4100",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 8.33,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_4187",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 8.79,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_4292",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 8.14,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_4365",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 13.29,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_4376",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.91,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_5124",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 8.08,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_5193",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.69,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6044",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.89,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6052",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.96,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6054",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.51,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6058",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.36,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6068",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 8.12,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6080",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.51,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6094",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.58,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6254",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.91,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6333",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 8.76,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6345",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 8.59,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6384",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.97,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6422",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.85,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6454",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 8.12,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6471",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 8.07,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6499",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.65,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6514",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.59,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6546",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.44,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6570",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 8.26,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6574",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.93,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6575",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 8.5,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6580",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.03,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6581",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 8.07,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6803",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 7.38,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6854",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 8.33,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6962",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 55.85,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_6998",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 51.33,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_7041",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 53.99,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_7046",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 11.59,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_7051",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 54.51,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_7074",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 66.22,
+      "location": "."
+    },
+    {
+      "subject_id": "941_S_7085",
+      "status": "success",
+      "num_files": 1,
+      "total_size_mb": 50.95,
+      "location": "."
+    }
+  ],
+  "timestamp": "2025-11-18T16:06:26.080928"
+}
