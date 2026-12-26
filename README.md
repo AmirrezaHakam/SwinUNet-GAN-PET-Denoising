@@ -1,12 +1,36 @@
 # SwinPix: Two-Stage Swin-UNet & PatchGAN for Low-Dose Brain PET Denoising
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.1%2B-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/Version-1.0.0-blue)](pyproject.toml)
+
 **SwinPix** is a two-stage PyTorch framework for restoring diagnostic-quality brain PET images from ultra-low-dose (5% count, Dose Reduction Factor = 20) acquisitions. Stage 1 (Phase 2) pretrains a Hybrid **Swin-UNet** generator using ICNR-initialized PixelShuffle upsampling and a composite Charbonnier + SSIM + 2D FFT frequency-domain loss to suppress Poisson noise without checkerboard artifacts. Stage 2 (Phase 3) refines anatomical sharpness and high-frequency tissue texture by fine-tuning the generator inside a conditional **Spectral-Normalized PatchGAN** framework with VGG19 perceptual loss and LSGAN adversarial supervision.
 
 ![Qualitative Reconstruction Comparison](assets/qualitative_comparison.png)
 
 ---
 
-## Repository Structure
+## Key Features
+
+- **End-to-End 9-Stage Medical Preprocessing (`src/preprocessing/`):** DICOM conversion, resampling, MNI152 spatial normalization, skull stripping, intensity normalization, DRF=20 Poisson noise simulation, subject-wise splitting, and slice extraction.
+- **Stage 1 — Hybrid Swin-UNet Pretraining (`scripts/train.py`):** PixelShuffle upsampling with ICNR initialization and composite Charbonnier + SSIM + 2D FFT loss.
+- **Stage 2 — Conditional PatchGAN Refinement (`scripts/train_gan.py`):** Spectral-normalized PatchGAN discriminator with LSGAN objective and VGG19 perceptual supervision.
+- **Comprehensive Evaluation & Benchmarking:** Standard image-quality metrics (`PSNR`, `SSIM`, `RMSE`, `MAE`), Sobel edge-preservation metrics (`EW-MAE`, `GM-MAE`), paired statistical tests (`scripts/run_statistics.py`), and FLOPs/VRAM/latency benchmarking (`scripts/benchmark.py`).
+- **Single-Volume / Slice Inference (`scripts/infer.py`):** CLI utility for denoising individual NIfTI volumes or slices from trained checkpoints.
+
+---
+
+## Tech Stack
+
+- **Deep Learning:** PyTorch (`>=2.1.0`), Torchvision (`>=0.16.0`)
+- **Medical Imaging:** NiBabel, PyDICOM, SimpleITK, Nilearn, ANTsPy (`antspyx`)
+- **Scientific & Visualization:** NumPy, SciPy, Pandas, scikit-image, scikit-learn, Matplotlib, Seaborn
+- **Configuration & Packaging:** `pyproject.toml` (setuptools, Ruff linting config), YAML experiment configs under `configs/`
+
+---
+
+## Project Structure
 
 ```text
 .
@@ -44,14 +68,19 @@
 
 ---
 
-## Installation & Environment Setup
+## Prerequisites
 
-Python **3.10+** and a CUDA-enabled PyTorch installation are recommended.
+- **Python 3.10+**
+- **CUDA-capable GPU** recommended for training and inference (install the matching PyTorch wheel from [pytorch.org](https://pytorch.org/))
+
+---
+
+## Installation & Quick Start
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/AmirrezaHakam/name.git
-cd name
+git clone https://github.com/AmirrezaHakam/SwinUNet-GAN-PET-Denoising.git
+cd SwinUNet-GAN-PET-Denoising
 
 # 2. Create and activate a virtual environment
 python -m venv .venv
@@ -171,6 +200,14 @@ If you use this codebase in your research, please cite:
   note    = {Master's Thesis}
 }
 ```
+
+---
+
+## Contributing & Security
+
+- Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request.
+- To report a security issue, see [SECURITY.md](SECURITY.md).
+- Release history is tracked in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
